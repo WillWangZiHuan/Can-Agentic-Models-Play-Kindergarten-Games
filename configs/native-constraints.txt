@@ -1,0 +1,39 @@
+numpy==1.26.0
+packaging==23.0
+typing_extensions==4.12.2
+filelock==3.13.1
+websockets==12.0
+scipy==1.15.3
+warp-lang==1.11.0
+click==8.1.7
+psutil==5.9.8
+wheel==0.45.1
+starlette==0.45.3
+onnx>=1.18,<1.22
+ipython<9
+virtualenv==20.30.0
+opencv-python-headless==4.11.0.86
+shapely>=2,<3
+msgpack-numpy>=0.4.8,<0.5
+# Task runtime dependencies of the pinned Isaac Lab sources.
+# Environment configs import device/retargeter definitions, even in headless mode.
+# The full livestream package and RL training extras are not installed.
+prettytable==3.3.0
+toml>=0.10.2,<1
+gymnasium==1.2.1
+trimesh==4.5.1
+pyglet<2
+transformers==4.57.6
+einops==0.8.2
+pillow==11.3.0
+protobuf==7.36.2
+tensorboard==2.21.0
+numba==0.59.1
+llvmlite==0.42.0
+hydra-core==1.3.8
+h5py==3.16.0
+flatdict==4.0.0
+hidapi==0.14.0.post2
+pin-pink==3.1.0
+daqp==0.7.2
+dex-retargeting==0.4.6

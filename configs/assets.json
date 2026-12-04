@@ -1,0 +1,1923 @@
+{
+  "dataset": "RoboDojo-Benchmark/RoboDojo",
+  "revision": "269457a3b42d8d0ae69898a601f2c1487c2f826e",
+  "files": [
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/ARX.usd",
+      "dataset_path": "Assets/Robots/x5/ARX.usd",
+      "size": 28300821,
+      "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63",
+      "source_oid": "45f0bb7006fa141bf73f6f31d5893a6958cf0f1e",
+      "lfs_sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/ARX.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/X5A.urdf",
+      "dataset_path": "Assets/Robots/x5/X5A.urdf",
+      "size": 9218,
+      "sha256": "7aaa308a1a5b6a213d914db86ba09ddd6252f25cb498ac9a148bfa6c7166a423",
+      "source_oid": "24f163e5deafaafe89398592ac4f9405186956bb",
+      "lfs_sha256": "7aaa308a1a5b6a213d914db86ba09ddd6252f25cb498ac9a148bfa6c7166a423",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/X5A.urdf"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/configuration/ARX_base.usd",
+      "dataset_path": "Assets/Robots/x5/configuration/ARX_base.usd",
+      "size": 28281338,
+      "sha256": "01a382332e3a60ee2fc61013d2ad13dd0df287d43142e2b854a6b3853e0c892b",
+      "source_oid": "55889f96fa9d68de52093473fb2e26d88fe77295",
+      "lfs_sha256": "01a382332e3a60ee2fc61013d2ad13dd0df287d43142e2b854a6b3853e0c892b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/configuration/ARX_base.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/configuration/ARX_physics.usd",
+      "dataset_path": "Assets/Robots/x5/configuration/ARX_physics.usd",
+      "size": 5459,
+      "sha256": "96369690dd2a0bdc583f21e7a985e2a0c0d9a50e0f4c6d41d8dc4d9c918df53b",
+      "source_oid": "af736deec42cc42ec7b25af3a656075727dcc24c",
+      "lfs_sha256": "96369690dd2a0bdc583f21e7a985e2a0c0d9a50e0f4c6d41d8dc4d9c918df53b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/configuration/ARX_physics.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/configuration/ARX_robot.usd",
+      "dataset_path": "Assets/Robots/x5/configuration/ARX_robot.usd",
+      "size": 1843,
+      "sha256": "89b2d4349c05691d71d13007f7747e61b64ab5bf7707cca55fcb0e575f45a063",
+      "source_oid": "f10a40deb4436251b82bc73ef8db1caa1a4f4de4",
+      "lfs_sha256": "89b2d4349c05691d71d13007f7747e61b64ab5bf7707cca55fcb0e575f45a063",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/configuration/ARX_robot.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/configuration/ARX_sensor.usd",
+      "dataset_path": "Assets/Robots/x5/configuration/ARX_sensor.usd",
+      "size": 643,
+      "sha256": "7dfddb8b25ea5ff43e327b63b22c496141bc727c89b616a06e022abcca847677",
+      "source_oid": "06ef0ccd5763eb4eca8a4eae8c6da6591dc8a4da",
+      "lfs_sha256": "7dfddb8b25ea5ff43e327b63b22c496141bc727c89b616a06e022abcca847677",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/configuration/ARX_sensor.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/configuration/X5A_temp_base.usd",
+      "dataset_path": "Assets/Robots/x5/configuration/X5A_temp_base.usd",
+      "size": 28282173,
+      "sha256": "18ac17e17edc1e6e1661f3b20cf59edd3ba4292150dfcb02c4f5c1def2a199ec",
+      "source_oid": "c4ba39cf5aa794dec45edf04d4b509805871b213",
+      "lfs_sha256": "18ac17e17edc1e6e1661f3b20cf59edd3ba4292150dfcb02c4f5c1def2a199ec",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/configuration/X5A_temp_base.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/configuration/X5A_temp_physics.usd",
+      "dataset_path": "Assets/Robots/x5/configuration/X5A_temp_physics.usd",
+      "size": 5752,
+      "sha256": "71959c376a0cb79c9cfef3e7c6449c9aa204590095965bdc37a094c1dad9f1e5",
+      "source_oid": "82b97f7413e89547860a052290f1f5233ea38951",
+      "lfs_sha256": "71959c376a0cb79c9cfef3e7c6449c9aa204590095965bdc37a094c1dad9f1e5",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/configuration/X5A_temp_physics.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/configuration/X5A_temp_robot.usd",
+      "dataset_path": "Assets/Robots/x5/configuration/X5A_temp_robot.usd",
+      "size": 1843,
+      "sha256": "89b2d4349c05691d71d13007f7747e61b64ab5bf7707cca55fcb0e575f45a063",
+      "source_oid": "f10a40deb4436251b82bc73ef8db1caa1a4f4de4",
+      "lfs_sha256": "89b2d4349c05691d71d13007f7747e61b64ab5bf7707cca55fcb0e575f45a063",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/configuration/X5A_temp_robot.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/configuration/X5A_temp_sensor.usd",
+      "dataset_path": "Assets/Robots/x5/configuration/X5A_temp_sensor.usd",
+      "size": 643,
+      "sha256": "7dfddb8b25ea5ff43e327b63b22c496141bc727c89b616a06e022abcca847677",
+      "source_oid": "06ef0ccd5763eb4eca8a4eae8c6da6591dc8a4da",
+      "lfs_sha256": "7dfddb8b25ea5ff43e327b63b22c496141bc727c89b616a06e022abcca847677",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/configuration/X5A_temp_sensor.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/curobo_tmp.yml",
+      "dataset_path": "Assets/Robots/x5/curobo_tmp.yml",
+      "size": 12526,
+      "sha256": "5eea08bf7ef276bf9dfd078ef9f69221e9a67c8cf6cd19fce5ef66d42e96b3f2",
+      "source_oid": "a389e3c2e7a8cca3ca8e69cb79e55436013112d7",
+      "lfs_sha256": "5eea08bf7ef276bf9dfd078ef9f69221e9a67c8cf6cd19fce5ef66d42e96b3f2",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/curobo_tmp.yml"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/meshes/base_link.STL",
+      "dataset_path": "Assets/Robots/x5/meshes/base_link.STL",
+      "size": 1611284,
+      "sha256": "898dbe3af3a98857358ac5a3d74e085ec9c69946737e767dad139776761cbd92",
+      "source_oid": "6532aa58efa197ba50c4d252e8299f4c3a0da9af",
+      "lfs_sha256": "898dbe3af3a98857358ac5a3d74e085ec9c69946737e767dad139776761cbd92",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/meshes/base_link.STL"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/meshes/camera.glb",
+      "dataset_path": "Assets/Robots/x5/meshes/camera.glb",
+      "size": 15899328,
+      "sha256": "9833e436988bcd83f3113ab1071428427c80d6a1392d9e0b7cf35d2b6e949d7c",
+      "source_oid": "c4bea71e3276fff3dbd825b88b68ff250922f8c6",
+      "lfs_sha256": "9833e436988bcd83f3113ab1071428427c80d6a1392d9e0b7cf35d2b6e949d7c",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/meshes/camera.glb"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/meshes/camera_base.glb",
+      "dataset_path": "Assets/Robots/x5/meshes/camera_base.glb",
+      "size": 62332,
+      "sha256": "d771a24ab886166536ffe4a0719af1163e44fac4067e07110cf72a7a01d260b0",
+      "source_oid": "2113e94c722ca2b42c5678f460bdd0e8a3c219d1",
+      "lfs_sha256": "d771a24ab886166536ffe4a0719af1163e44fac4067e07110cf72a7a01d260b0",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/meshes/camera_base.glb"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/meshes/link1.STL",
+      "dataset_path": "Assets/Robots/x5/meshes/link1.STL",
+      "size": 162184,
+      "sha256": "04a52b86a5b28c847377a9167e7effab0478fa591052e83b0b32cf8709bb3885",
+      "source_oid": "5e5cf5feff7cd7d8695cee6b5d1ed55de9d59e30",
+      "lfs_sha256": "04a52b86a5b28c847377a9167e7effab0478fa591052e83b0b32cf8709bb3885",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/meshes/link1.STL"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/meshes/link2.STL",
+      "dataset_path": "Assets/Robots/x5/meshes/link2.STL",
+      "size": 4353884,
+      "sha256": "2865da6a962c814abaf9251497bcf5f5e3b67610e3b657ddcaa9de8b3d45e83e",
+      "source_oid": "5a3dc4c31ae213d358d13acc94a3631bf0228247",
+      "lfs_sha256": "2865da6a962c814abaf9251497bcf5f5e3b67610e3b657ddcaa9de8b3d45e83e",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/meshes/link2.STL"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/meshes/link3.STL",
+      "dataset_path": "Assets/Robots/x5/meshes/link3.STL",
+      "size": 1052684,
+      "sha256": "3ac2411b0cbffcf4808cae4c215cfeab607f240cd124eeba209ac7986ac047c0",
+      "source_oid": "cd3831724a6c4cbe0a3d6c86ffb48a558844bed2",
+      "lfs_sha256": "3ac2411b0cbffcf4808cae4c215cfeab607f240cd124eeba209ac7986ac047c0",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/meshes/link3.STL"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/meshes/link4.STL",
+      "dataset_path": "Assets/Robots/x5/meshes/link4.STL",
+      "size": 142784,
+      "sha256": "3447ddef920c22e4607b887e1cc588037dfb51c37825c4cac86a5391425469c4",
+      "source_oid": "7a02de5c1e6acfe96ce6c8687e1c93d4ea14d8fe",
+      "lfs_sha256": "3447ddef920c22e4607b887e1cc588037dfb51c37825c4cac86a5391425469c4",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/meshes/link4.STL"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/meshes/link5.STL",
+      "dataset_path": "Assets/Robots/x5/meshes/link5.STL",
+      "size": 679584,
+      "sha256": "934b3e70ce2987f8de999de29d8ef72c8370dced8e9fdf6f9ddd3e7e24c1e464",
+      "source_oid": "ce3d65cfb78e8065de96e456b0a06e6a71c2e038",
+      "lfs_sha256": "934b3e70ce2987f8de999de29d8ef72c8370dced8e9fdf6f9ddd3e7e24c1e464",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/meshes/link5.STL"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/meshes/link6.STL",
+      "dataset_path": "Assets/Robots/x5/meshes/link6.STL",
+      "size": 643784,
+      "sha256": "32dca4ededcf3215163207b9aea1046114ae59921555d1e068ee46fa6e53915e",
+      "source_oid": "e78a94aa6973f9f01de45176c4f0e17b0d185ed4",
+      "lfs_sha256": "32dca4ededcf3215163207b9aea1046114ae59921555d1e068ee46fa6e53915e",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/meshes/link6.STL"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/meshes/link7.STL",
+      "dataset_path": "Assets/Robots/x5/meshes/link7.STL",
+      "size": 65284,
+      "sha256": "ec3d40b39cccde0075ca3d16603f14f180fce41a46b446473d384def7a1b0be0",
+      "source_oid": "71c00d30d73d785a2bb31b88038aec6e30a1b579",
+      "lfs_sha256": "ec3d40b39cccde0075ca3d16603f14f180fce41a46b446473d384def7a1b0be0",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/meshes/link7.STL"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/meshes/link8.STL",
+      "dataset_path": "Assets/Robots/x5/meshes/link8.STL",
+      "size": 65284,
+      "sha256": "29f7a8379cad81797e82e4ba099455cc275ac6ac5bb9e264ce46719fd7d2bb60",
+      "source_oid": "7acde1c443ed69cd3e54c5c96d0cd91fffd0e262",
+      "lfs_sha256": "29f7a8379cad81797e82e4ba099455cc275ac6ac5bb9e264ce46719fd7d2bb60",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/meshes/link8.STL"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Robots/x5/robot_config.yml",
+      "dataset_path": "Assets/Robots/x5/robot_config.yml",
+      "size": 794,
+      "sha256": "9de4f63b84c0f730623c09af7a2d530d84973981397280b6e4b626b50ba6f1c9",
+      "source_oid": "4d23bf5e1da782832bbb815e009db6fde84fdf91",
+      "lfs_sha256": "9de4f63b84c0f730623c09af7a2d530d84973981397280b6e4b626b50ba6f1c9",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Robots/x5/robot_config.yml"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/.thumbs/256x256/SimpleRoom.usd.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/.thumbs/256x256/SimpleRoom.usd.png",
+      "size": 54337,
+      "sha256": "26aa63c797b2b85bec13865521c60f7f34f15f8bffa34799ae0678aa44b85668",
+      "source_oid": "e97941f1f17cadb94f16baa04d55a576eee5c68a",
+      "lfs_sha256": "26aa63c797b2b85bec13865521c60f7f34f15f8bffa34799ae0678aa44b85668",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/.thumbs/256x256/SimpleRoom.usd.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/SimpleRoom.json",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/SimpleRoom.json",
+      "size": 416,
+      "sha256": "ea5adc9b0a1602b1a4c301c01c386a1adf7e49dc18e1239080ebe4a04bda73d2",
+      "source_oid": "6712b1fddf6d683834c3643f2a5963ae365d73c7",
+      "lfs_sha256": "ea5adc9b0a1602b1a4c301c01c386a1adf7e49dc18e1239080ebe4a04bda73d2",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/SimpleRoom.json"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/SimpleRoom.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/SimpleRoom.png",
+      "size": 871,
+      "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "source_oid": "8f35e78afaffccd133549106277365c5b134f553",
+      "lfs_sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/SimpleRoom.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/SimpleRoom_room001.json",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/SimpleRoom_room001.json",
+      "size": 28181,
+      "sha256": "a6226f57d18aeb57a70c5e76d951fdb242231ff8d3747c7dd18c77bfe264c09f",
+      "source_oid": "c2850725fd879de95e779757b666b2a86c158d24",
+      "lfs_sha256": "a6226f57d18aeb57a70c5e76d951fdb242231ff8d3747c7dd18c77bfe264c09f",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/SimpleRoom_room001.json"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice000.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice000.png",
+      "size": 901,
+      "sha256": "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f",
+      "source_oid": "c13fc58f3849ac863b17ce926b52ec143c00e2c4",
+      "lfs_sha256": "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice000.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice001.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice001.png",
+      "size": 901,
+      "sha256": "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f",
+      "source_oid": "c13fc58f3849ac863b17ce926b52ec143c00e2c4",
+      "lfs_sha256": "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice001.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice002.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice002.png",
+      "size": 901,
+      "sha256": "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f",
+      "source_oid": "c13fc58f3849ac863b17ce926b52ec143c00e2c4",
+      "lfs_sha256": "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice002.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice003.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice003.png",
+      "size": 901,
+      "sha256": "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f",
+      "source_oid": "c13fc58f3849ac863b17ce926b52ec143c00e2c4",
+      "lfs_sha256": "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice003.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice004.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice004.png",
+      "size": 879,
+      "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "source_oid": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "lfs_sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice004.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice005.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice005.png",
+      "size": 879,
+      "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "source_oid": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "lfs_sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice005.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice006.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice006.png",
+      "size": 879,
+      "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "source_oid": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "lfs_sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice006.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice007.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice007.png",
+      "size": 879,
+      "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "source_oid": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "lfs_sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice007.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice008.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice008.png",
+      "size": 879,
+      "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "source_oid": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "lfs_sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice008.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice009.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice009.png",
+      "size": 879,
+      "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "source_oid": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "lfs_sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice009.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice010.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice010.png",
+      "size": 879,
+      "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "source_oid": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "lfs_sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice010.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice011.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice011.png",
+      "size": 879,
+      "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "source_oid": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "lfs_sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice011.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice012.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice012.png",
+      "size": 879,
+      "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "source_oid": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "lfs_sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice012.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice013.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice013.png",
+      "size": 879,
+      "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "source_oid": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "lfs_sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice013.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice014.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice014.png",
+      "size": 877,
+      "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "source_oid": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "lfs_sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice014.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice015.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice015.png",
+      "size": 877,
+      "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "source_oid": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "lfs_sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice015.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice016.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice016.png",
+      "size": 877,
+      "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "source_oid": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "lfs_sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice016.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice017.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice017.png",
+      "size": 877,
+      "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "source_oid": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "lfs_sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice017.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice018.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice018.png",
+      "size": 877,
+      "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "source_oid": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "lfs_sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice018.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice019.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice019.png",
+      "size": 877,
+      "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "source_oid": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "lfs_sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice019.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice020.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice020.png",
+      "size": 877,
+      "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "source_oid": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "lfs_sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice020.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice021.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice021.png",
+      "size": 877,
+      "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "source_oid": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "lfs_sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice021.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice022.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice022.png",
+      "size": 877,
+      "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "source_oid": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "lfs_sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice022.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice023.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice023.png",
+      "size": 878,
+      "sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+      "source_oid": "f26bd2102af4eaac5b396f2a335ac9ab28995d09",
+      "lfs_sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice023.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice024.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice024.png",
+      "size": 878,
+      "sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+      "source_oid": "f26bd2102af4eaac5b396f2a335ac9ab28995d09",
+      "lfs_sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice024.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice025.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice025.png",
+      "size": 878,
+      "sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+      "source_oid": "f26bd2102af4eaac5b396f2a335ac9ab28995d09",
+      "lfs_sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice025.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice026.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice026.png",
+      "size": 878,
+      "sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+      "source_oid": "f26bd2102af4eaac5b396f2a335ac9ab28995d09",
+      "lfs_sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice026.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice027.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice027.png",
+      "size": 878,
+      "sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+      "source_oid": "f26bd2102af4eaac5b396f2a335ac9ab28995d09",
+      "lfs_sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice027.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice028.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice028.png",
+      "size": 878,
+      "sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+      "source_oid": "f26bd2102af4eaac5b396f2a335ac9ab28995d09",
+      "lfs_sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice028.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice029.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice029.png",
+      "size": 882,
+      "sha256": "d4723cea179d0b1e37107c97aa58684bce13a575e65957eb75ca5d4b09a0fd43",
+      "source_oid": "bd7e3daad1b3a4da84acd8360b593d4587bf6ea7",
+      "lfs_sha256": "d4723cea179d0b1e37107c97aa58684bce13a575e65957eb75ca5d4b09a0fd43",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice029.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice030.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice030.png",
+      "size": 882,
+      "sha256": "d4723cea179d0b1e37107c97aa58684bce13a575e65957eb75ca5d4b09a0fd43",
+      "source_oid": "bd7e3daad1b3a4da84acd8360b593d4587bf6ea7",
+      "lfs_sha256": "d4723cea179d0b1e37107c97aa58684bce13a575e65957eb75ca5d4b09a0fd43",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice030.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice031.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice031.png",
+      "size": 882,
+      "sha256": "d4723cea179d0b1e37107c97aa58684bce13a575e65957eb75ca5d4b09a0fd43",
+      "source_oid": "bd7e3daad1b3a4da84acd8360b593d4587bf6ea7",
+      "lfs_sha256": "d4723cea179d0b1e37107c97aa58684bce13a575e65957eb75ca5d4b09a0fd43",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice031.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice032.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice032.png",
+      "size": 880,
+      "sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+      "source_oid": "1757eb7c04bdd70dcfab264530b18ce0242d2145",
+      "lfs_sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice032.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice033.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice033.png",
+      "size": 880,
+      "sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+      "source_oid": "1757eb7c04bdd70dcfab264530b18ce0242d2145",
+      "lfs_sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice033.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice034.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice034.png",
+      "size": 880,
+      "sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+      "source_oid": "1757eb7c04bdd70dcfab264530b18ce0242d2145",
+      "lfs_sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice034.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice035.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice035.png",
+      "size": 880,
+      "sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+      "source_oid": "1757eb7c04bdd70dcfab264530b18ce0242d2145",
+      "lfs_sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice035.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice036.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice036.png",
+      "size": 880,
+      "sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+      "source_oid": "1757eb7c04bdd70dcfab264530b18ce0242d2145",
+      "lfs_sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice036.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice037.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice037.png",
+      "size": 880,
+      "sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+      "source_oid": "1757eb7c04bdd70dcfab264530b18ce0242d2145",
+      "lfs_sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice037.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice038.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice038.png",
+      "size": 880,
+      "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "source_oid": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "lfs_sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice038.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice039.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice039.png",
+      "size": 880,
+      "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "source_oid": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "lfs_sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice039.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice040.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice040.png",
+      "size": 880,
+      "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "source_oid": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "lfs_sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice040.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice041.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice041.png",
+      "size": 880,
+      "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "source_oid": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "lfs_sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice041.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice042.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice042.png",
+      "size": 880,
+      "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "source_oid": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "lfs_sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice042.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice043.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice043.png",
+      "size": 880,
+      "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "source_oid": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "lfs_sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice043.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice044.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice044.png",
+      "size": 880,
+      "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "source_oid": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "lfs_sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice044.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice045.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice045.png",
+      "size": 880,
+      "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "source_oid": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "lfs_sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice045.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice046.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice046.png",
+      "size": 880,
+      "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "source_oid": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "lfs_sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice046.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice047.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice047.png",
+      "size": 880,
+      "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "source_oid": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "lfs_sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice047.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice048.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice048.png",
+      "size": 902,
+      "sha256": "27bfe7c7e69352e3d7b76f090d99336c9a085171050df06428abf0c77b5d00dd",
+      "source_oid": "676aaeb5f094c61e79850757d4aa43e4fd5e89b5",
+      "lfs_sha256": "27bfe7c7e69352e3d7b76f090d99336c9a085171050df06428abf0c77b5d00dd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice048.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice049.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice049.png",
+      "size": 902,
+      "sha256": "27bfe7c7e69352e3d7b76f090d99336c9a085171050df06428abf0c77b5d00dd",
+      "source_oid": "676aaeb5f094c61e79850757d4aa43e4fd5e89b5",
+      "lfs_sha256": "27bfe7c7e69352e3d7b76f090d99336c9a085171050df06428abf0c77b5d00dd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice049.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice050.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice050.png",
+      "size": 902,
+      "sha256": "27bfe7c7e69352e3d7b76f090d99336c9a085171050df06428abf0c77b5d00dd",
+      "source_oid": "676aaeb5f094c61e79850757d4aa43e4fd5e89b5",
+      "lfs_sha256": "27bfe7c7e69352e3d7b76f090d99336c9a085171050df06428abf0c77b5d00dd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice050.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice051.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice051.png",
+      "size": 902,
+      "sha256": "53cabbf69d4eb817315198ef19be6b3171f1ed2ec73f9203e02152e01e436e4c",
+      "source_oid": "7e043ac6a2ccf034e0460a8984225995fc17bfac",
+      "lfs_sha256": "53cabbf69d4eb817315198ef19be6b3171f1ed2ec73f9203e02152e01e436e4c",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice051.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice052.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice052.png",
+      "size": 902,
+      "sha256": "53cabbf69d4eb817315198ef19be6b3171f1ed2ec73f9203e02152e01e436e4c",
+      "source_oid": "7e043ac6a2ccf034e0460a8984225995fc17bfac",
+      "lfs_sha256": "53cabbf69d4eb817315198ef19be6b3171f1ed2ec73f9203e02152e01e436e4c",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice052.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice053.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice053.png",
+      "size": 903,
+      "sha256": "ee32043a3662e1b91209b247c21b38cb9b7fd4b906a758e19f34e7579a9475ca",
+      "source_oid": "08c2822befba473005dee598f56ef94c3e01db40",
+      "lfs_sha256": "ee32043a3662e1b91209b247c21b38cb9b7fd4b906a758e19f34e7579a9475ca",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice053.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice054.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice054.png",
+      "size": 903,
+      "sha256": "ee32043a3662e1b91209b247c21b38cb9b7fd4b906a758e19f34e7579a9475ca",
+      "source_oid": "08c2822befba473005dee598f56ef94c3e01db40",
+      "lfs_sha256": "ee32043a3662e1b91209b247c21b38cb9b7fd4b906a758e19f34e7579a9475ca",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice054.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice055.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice055.png",
+      "size": 907,
+      "sha256": "67efc49c6554776e7b2e0c6c4dbbe46697dfb5a403c0b6af5ccc3b89ba4d4e3f",
+      "source_oid": "9fc366c06dd1a834e4f68f1ea58755684c518cd1",
+      "lfs_sha256": "67efc49c6554776e7b2e0c6c4dbbe46697dfb5a403c0b6af5ccc3b89ba4d4e3f",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice055.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice056.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice056.png",
+      "size": 907,
+      "sha256": "67efc49c6554776e7b2e0c6c4dbbe46697dfb5a403c0b6af5ccc3b89ba4d4e3f",
+      "source_oid": "9fc366c06dd1a834e4f68f1ea58755684c518cd1",
+      "lfs_sha256": "67efc49c6554776e7b2e0c6c4dbbe46697dfb5a403c0b6af5ccc3b89ba4d4e3f",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice056.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice057.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice057.png",
+      "size": 907,
+      "sha256": "67efc49c6554776e7b2e0c6c4dbbe46697dfb5a403c0b6af5ccc3b89ba4d4e3f",
+      "source_oid": "9fc366c06dd1a834e4f68f1ea58755684c518cd1",
+      "lfs_sha256": "67efc49c6554776e7b2e0c6c4dbbe46697dfb5a403c0b6af5ccc3b89ba4d4e3f",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice057.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice058.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice058.png",
+      "size": 905,
+      "sha256": "4c2ac213ba37ca8a68357b52b4e8e1e24c0f6ebe6ae8c5b9d819e3d6a600a6b7",
+      "source_oid": "f4f606e386e91c7c0727352ee15aadd3124492ae",
+      "lfs_sha256": "4c2ac213ba37ca8a68357b52b4e8e1e24c0f6ebe6ae8c5b9d819e3d6a600a6b7",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice058.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice000.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice000.png",
+      "size": 885,
+      "sha256": "6eca35c75aab7f66c9c90db8ebfe5b35d412ba17003763eadd85426410209683",
+      "source_oid": "bc0ac25a1d0ae9c27e960fb67e1ec79f5e1d7561",
+      "lfs_sha256": "6eca35c75aab7f66c9c90db8ebfe5b35d412ba17003763eadd85426410209683",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice000.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice001.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice001.png",
+      "size": 885,
+      "sha256": "6eca35c75aab7f66c9c90db8ebfe5b35d412ba17003763eadd85426410209683",
+      "source_oid": "bc0ac25a1d0ae9c27e960fb67e1ec79f5e1d7561",
+      "lfs_sha256": "6eca35c75aab7f66c9c90db8ebfe5b35d412ba17003763eadd85426410209683",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice001.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice002.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice002.png",
+      "size": 885,
+      "sha256": "6eca35c75aab7f66c9c90db8ebfe5b35d412ba17003763eadd85426410209683",
+      "source_oid": "bc0ac25a1d0ae9c27e960fb67e1ec79f5e1d7561",
+      "lfs_sha256": "6eca35c75aab7f66c9c90db8ebfe5b35d412ba17003763eadd85426410209683",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice002.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice003.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice003.png",
+      "size": 885,
+      "sha256": "fb8321cc6d9add94513f92c40c73097b8ff20ac86250ff049c3745dd1970f57c",
+      "source_oid": "7f4b26fb9d1ea9b07526b96a19c98756cbb574d7",
+      "lfs_sha256": "fb8321cc6d9add94513f92c40c73097b8ff20ac86250ff049c3745dd1970f57c",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice003.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice004.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice004.png",
+      "size": 860,
+      "sha256": "1e747c42e4ce57ad9f745b77d230d34ae2ecfb6c0b74e77043729b08afbf485b",
+      "source_oid": "c506e44ae17136331ead7dbfaa34631961d12d27",
+      "lfs_sha256": "1e747c42e4ce57ad9f745b77d230d34ae2ecfb6c0b74e77043729b08afbf485b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice004.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice005.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice005.png",
+      "size": 860,
+      "sha256": "1e747c42e4ce57ad9f745b77d230d34ae2ecfb6c0b74e77043729b08afbf485b",
+      "source_oid": "c506e44ae17136331ead7dbfaa34631961d12d27",
+      "lfs_sha256": "1e747c42e4ce57ad9f745b77d230d34ae2ecfb6c0b74e77043729b08afbf485b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice005.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice006.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice006.png",
+      "size": 856,
+      "sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+      "source_oid": "f92d552b4d450d6908b1d00fa9a0118a02b64dfc",
+      "lfs_sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice006.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice007.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice007.png",
+      "size": 856,
+      "sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+      "source_oid": "f92d552b4d450d6908b1d00fa9a0118a02b64dfc",
+      "lfs_sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice007.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice008.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice008.png",
+      "size": 856,
+      "sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+      "source_oid": "f92d552b4d450d6908b1d00fa9a0118a02b64dfc",
+      "lfs_sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice008.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice009.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice009.png",
+      "size": 856,
+      "sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+      "source_oid": "f92d552b4d450d6908b1d00fa9a0118a02b64dfc",
+      "lfs_sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice009.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice010.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice010.png",
+      "size": 856,
+      "sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+      "source_oid": "f92d552b4d450d6908b1d00fa9a0118a02b64dfc",
+      "lfs_sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice010.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice011.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice011.png",
+      "size": 856,
+      "sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+      "source_oid": "f92d552b4d450d6908b1d00fa9a0118a02b64dfc",
+      "lfs_sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice011.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice012.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice012.png",
+      "size": 855,
+      "sha256": "985c786f2e4c1adbcaca0eb00ed3ac003a573b5b50e0bea3df6dad29b3f22fa9",
+      "source_oid": "d06ebc1611097df15cbfc535b079c3c23108fedc",
+      "lfs_sha256": "985c786f2e4c1adbcaca0eb00ed3ac003a573b5b50e0bea3df6dad29b3f22fa9",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice012.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice013.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice013.png",
+      "size": 855,
+      "sha256": "985c786f2e4c1adbcaca0eb00ed3ac003a573b5b50e0bea3df6dad29b3f22fa9",
+      "source_oid": "d06ebc1611097df15cbfc535b079c3c23108fedc",
+      "lfs_sha256": "985c786f2e4c1adbcaca0eb00ed3ac003a573b5b50e0bea3df6dad29b3f22fa9",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice013.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice014.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice014.png",
+      "size": 862,
+      "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "source_oid": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "lfs_sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice014.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice015.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice015.png",
+      "size": 862,
+      "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "source_oid": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "lfs_sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice015.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice016.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice016.png",
+      "size": 862,
+      "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "source_oid": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "lfs_sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice016.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice017.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice017.png",
+      "size": 862,
+      "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "source_oid": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "lfs_sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice017.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice018.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice018.png",
+      "size": 862,
+      "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "source_oid": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "lfs_sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice018.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice019.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice019.png",
+      "size": 862,
+      "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "source_oid": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "lfs_sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice019.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice020.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice020.png",
+      "size": 862,
+      "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "source_oid": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "lfs_sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice020.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice021.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice021.png",
+      "size": 862,
+      "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "source_oid": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "lfs_sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice021.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice022.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice022.png",
+      "size": 862,
+      "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "source_oid": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "lfs_sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice022.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice023.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice023.png",
+      "size": 865,
+      "sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+      "source_oid": "853cb2b675f0a343109b513c9c424c3667662665",
+      "lfs_sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice023.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice024.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice024.png",
+      "size": 865,
+      "sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+      "source_oid": "853cb2b675f0a343109b513c9c424c3667662665",
+      "lfs_sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice024.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice025.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice025.png",
+      "size": 865,
+      "sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+      "source_oid": "853cb2b675f0a343109b513c9c424c3667662665",
+      "lfs_sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice025.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice026.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice026.png",
+      "size": 865,
+      "sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+      "source_oid": "853cb2b675f0a343109b513c9c424c3667662665",
+      "lfs_sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice026.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice027.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice027.png",
+      "size": 865,
+      "sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+      "source_oid": "853cb2b675f0a343109b513c9c424c3667662665",
+      "lfs_sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice027.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice028.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice028.png",
+      "size": 865,
+      "sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+      "source_oid": "853cb2b675f0a343109b513c9c424c3667662665",
+      "lfs_sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice028.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice029.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice029.png",
+      "size": 869,
+      "sha256": "94fbc396548542a0bf45f57a11f045ea45b415712069e0b31345a70f227b0856",
+      "source_oid": "79f9213586b475069b3e7e286b09d56d250faea9",
+      "lfs_sha256": "94fbc396548542a0bf45f57a11f045ea45b415712069e0b31345a70f227b0856",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice029.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice030.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice030.png",
+      "size": 869,
+      "sha256": "94fbc396548542a0bf45f57a11f045ea45b415712069e0b31345a70f227b0856",
+      "source_oid": "79f9213586b475069b3e7e286b09d56d250faea9",
+      "lfs_sha256": "94fbc396548542a0bf45f57a11f045ea45b415712069e0b31345a70f227b0856",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice030.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice031.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice031.png",
+      "size": 869,
+      "sha256": "94fbc396548542a0bf45f57a11f045ea45b415712069e0b31345a70f227b0856",
+      "source_oid": "79f9213586b475069b3e7e286b09d56d250faea9",
+      "lfs_sha256": "94fbc396548542a0bf45f57a11f045ea45b415712069e0b31345a70f227b0856",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice031.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice032.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice032.png",
+      "size": 869,
+      "sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+      "source_oid": "97dbe8a7be8c67941c8ed87e807b7156fd517a43",
+      "lfs_sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice032.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice033.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice033.png",
+      "size": 869,
+      "sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+      "source_oid": "97dbe8a7be8c67941c8ed87e807b7156fd517a43",
+      "lfs_sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice033.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice034.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice034.png",
+      "size": 869,
+      "sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+      "source_oid": "97dbe8a7be8c67941c8ed87e807b7156fd517a43",
+      "lfs_sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice034.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice035.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice035.png",
+      "size": 869,
+      "sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+      "source_oid": "97dbe8a7be8c67941c8ed87e807b7156fd517a43",
+      "lfs_sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice035.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice036.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice036.png",
+      "size": 869,
+      "sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+      "source_oid": "97dbe8a7be8c67941c8ed87e807b7156fd517a43",
+      "lfs_sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice036.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice037.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice037.png",
+      "size": 869,
+      "sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+      "source_oid": "97dbe8a7be8c67941c8ed87e807b7156fd517a43",
+      "lfs_sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice037.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice038.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice038.png",
+      "size": 871,
+      "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "source_oid": "8f35e78afaffccd133549106277365c5b134f553",
+      "lfs_sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice038.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice039.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice039.png",
+      "size": 871,
+      "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "source_oid": "8f35e78afaffccd133549106277365c5b134f553",
+      "lfs_sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice039.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice040.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice040.png",
+      "size": 871,
+      "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "source_oid": "8f35e78afaffccd133549106277365c5b134f553",
+      "lfs_sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice040.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice041.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice041.png",
+      "size": 871,
+      "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "source_oid": "8f35e78afaffccd133549106277365c5b134f553",
+      "lfs_sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice041.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice042.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice042.png",
+      "size": 871,
+      "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "source_oid": "8f35e78afaffccd133549106277365c5b134f553",
+      "lfs_sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice042.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice043.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice043.png",
+      "size": 871,
+      "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "source_oid": "8f35e78afaffccd133549106277365c5b134f553",
+      "lfs_sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice043.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice044.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice044.png",
+      "size": 871,
+      "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "source_oid": "8f35e78afaffccd133549106277365c5b134f553",
+      "lfs_sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice044.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice045.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice045.png",
+      "size": 871,
+      "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "source_oid": "8f35e78afaffccd133549106277365c5b134f553",
+      "lfs_sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice045.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice046.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice046.png",
+      "size": 871,
+      "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "source_oid": "8f35e78afaffccd133549106277365c5b134f553",
+      "lfs_sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice046.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice047.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice047.png",
+      "size": 871,
+      "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "source_oid": "8f35e78afaffccd133549106277365c5b134f553",
+      "lfs_sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice047.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice048.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice048.png",
+      "size": 895,
+      "sha256": "d20e10ba6fa7e608db3a236ac385a990d79cd64f3bbc3daf5def64b70c8e6e2a",
+      "source_oid": "6496f3ffc17856a0746ca5c51247bd464948394e",
+      "lfs_sha256": "d20e10ba6fa7e608db3a236ac385a990d79cd64f3bbc3daf5def64b70c8e6e2a",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice048.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice049.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice049.png",
+      "size": 895,
+      "sha256": "d20e10ba6fa7e608db3a236ac385a990d79cd64f3bbc3daf5def64b70c8e6e2a",
+      "source_oid": "6496f3ffc17856a0746ca5c51247bd464948394e",
+      "lfs_sha256": "d20e10ba6fa7e608db3a236ac385a990d79cd64f3bbc3daf5def64b70c8e6e2a",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice049.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice050.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice050.png",
+      "size": 895,
+      "sha256": "d20e10ba6fa7e608db3a236ac385a990d79cd64f3bbc3daf5def64b70c8e6e2a",
+      "source_oid": "6496f3ffc17856a0746ca5c51247bd464948394e",
+      "lfs_sha256": "d20e10ba6fa7e608db3a236ac385a990d79cd64f3bbc3daf5def64b70c8e6e2a",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice050.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice051.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice051.png",
+      "size": 892,
+      "sha256": "e0693626ccad288973567af279978e379b9f910d0254cb8c841c10a2442c7eca",
+      "source_oid": "542959b2158711307acc0e7fb50fe882fcc97766",
+      "lfs_sha256": "e0693626ccad288973567af279978e379b9f910d0254cb8c841c10a2442c7eca",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice051.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice052.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice052.png",
+      "size": 892,
+      "sha256": "e0693626ccad288973567af279978e379b9f910d0254cb8c841c10a2442c7eca",
+      "source_oid": "542959b2158711307acc0e7fb50fe882fcc97766",
+      "lfs_sha256": "e0693626ccad288973567af279978e379b9f910d0254cb8c841c10a2442c7eca",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice052.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice053.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice053.png",
+      "size": 891,
+      "sha256": "b0adca0340da745695f9d18ff927fdb5f016a49dc15f89a001edf0a8ee91e696",
+      "source_oid": "9fd70f180c0eaf741b31fcb8233c4d6732415332",
+      "lfs_sha256": "b0adca0340da745695f9d18ff927fdb5f016a49dc15f89a001edf0a8ee91e696",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice053.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice054.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice054.png",
+      "size": 891,
+      "sha256": "b0adca0340da745695f9d18ff927fdb5f016a49dc15f89a001edf0a8ee91e696",
+      "source_oid": "9fd70f180c0eaf741b31fcb8233c4d6732415332",
+      "lfs_sha256": "b0adca0340da745695f9d18ff927fdb5f016a49dc15f89a001edf0a8ee91e696",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice054.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice055.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice055.png",
+      "size": 892,
+      "sha256": "a4260b45cccbff6d80e9178b8f4ffeda6ff5865586cad5a310a98b73e1352cbf",
+      "source_oid": "ad3837771c82b3e2e6af8dc6e16a3f7cbbf461bb",
+      "lfs_sha256": "a4260b45cccbff6d80e9178b8f4ffeda6ff5865586cad5a310a98b73e1352cbf",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice055.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice056.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice056.png",
+      "size": 892,
+      "sha256": "a4260b45cccbff6d80e9178b8f4ffeda6ff5865586cad5a310a98b73e1352cbf",
+      "source_oid": "ad3837771c82b3e2e6af8dc6e16a3f7cbbf461bb",
+      "lfs_sha256": "a4260b45cccbff6d80e9178b8f4ffeda6ff5865586cad5a310a98b73e1352cbf",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice056.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice057.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice057.png",
+      "size": 892,
+      "sha256": "a4260b45cccbff6d80e9178b8f4ffeda6ff5865586cad5a310a98b73e1352cbf",
+      "source_oid": "ad3837771c82b3e2e6af8dc6e16a3f7cbbf461bb",
+      "lfs_sha256": "a4260b45cccbff6d80e9178b8f4ffeda6ff5865586cad5a310a98b73e1352cbf",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice057.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice058.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice058.png",
+      "size": 885,
+      "sha256": "8308fb4d1fedf684c85a4b7aa3d7262f5de814bf465945ccf164e322ab2e24c4",
+      "source_oid": "cd4ffc6ae6acffaa314f248f2caf38bbae3d34da",
+      "lfs_sha256": "8308fb4d1fedf684c85a4b7aa3d7262f5de814bf465945ccf164e322ab2e24c4",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice058.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Base_Color.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Base_Color.png",
+      "size": 309606,
+      "sha256": "49a93f3124cc628d579ac7ad39708ef1692c642668fd9ae784264dd728069bfd",
+      "source_oid": "175b09c5652d0b235820d1f6f1814bb5b9d56024",
+      "lfs_sha256": "49a93f3124cc628d579ac7ad39708ef1692c642668fd9ae784264dd728069bfd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Base_Color.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Mixed_AO.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Mixed_AO.png",
+      "size": 1110839,
+      "sha256": "1a53593fa84590c8339714c247a7b5b71bd578ce72fc0168b1e335efb0a17cd5",
+      "source_oid": "12aa919d665ff08a2cbc50d0898ae5d6f965c1dc",
+      "lfs_sha256": "1a53593fa84590c8339714c247a7b5b71bd578ce72fc0168b1e335efb0a17cd5",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Mixed_AO.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Normal_DirectX.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Normal_DirectX.png",
+      "size": 2052839,
+      "sha256": "12aec50406cf9ba8f5c32cb27d35dd1af367433a7cd91de5d191fe0ddec57009",
+      "source_oid": "f09118d6cf7b5442303dc6ed773c27b976fd4978",
+      "lfs_sha256": "12aec50406cf9ba8f5c32cb27d35dd1af367433a7cd91de5d191fe0ddec57009",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Normal_DirectX.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Roughness.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Roughness.png",
+      "size": 87313,
+      "sha256": "0ab8364b5adfab4bd74ac4df359eb271595b3f0593eaf7e50ffd539b6155ad7c",
+      "source_oid": "97423a129cbac2f87213a9bff78c4f9366621074",
+      "lfs_sha256": "0ab8364b5adfab4bd74ac4df359eb271595b3f0593eaf7e50ffd539b6155ad7c",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Roughness.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_AO.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_AO.png",
+      "size": 100361,
+      "sha256": "8917fc3f37e3e5985823f01339d5009eb2094ba3156f6f1326cd3ada0e9836c3",
+      "source_oid": "0cddc9ed0f48ebcbcdf4a978047aa7000418f49d",
+      "lfs_sha256": "8917fc3f37e3e5985823f01339d5009eb2094ba3156f6f1326cd3ada0e9836c3",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_AO.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Color.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Color.png",
+      "size": 17770200,
+      "sha256": "c67a4b0c0d77134cbe667af01b81861b5c157a738d7659fb3d348dabc204fe2f",
+      "source_oid": "2f0e656f140eceb056f66d689f5ed70d70878214",
+      "lfs_sha256": "c67a4b0c0d77134cbe667af01b81861b5c157a738d7659fb3d348dabc204fe2f",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Color.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Normal.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Normal.png",
+      "size": 9157075,
+      "sha256": "ef2d766ab27ff02e3b519a9438746d94264dc130bdc23f6ddddd89fed57e8c81",
+      "source_oid": "ce295dda12cd9b7b5bec4c74092aded0f331b03f",
+      "lfs_sha256": "ef2d766ab27ff02e3b519a9438746d94264dc130bdc23f6ddddd89fed57e8c81",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Normal.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Rough.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Rough.png",
+      "size": 7945746,
+      "sha256": "dd7abcbf1627299aaddc730f4399683a51dbae4dca8180e683d71e4533d67b96",
+      "source_oid": "59e8d1deee036c9e93127e8a800fa7d27a2d99fa",
+      "lfs_sha256": "dd7abcbf1627299aaddc730f4399683a51dbae4dca8180e683d71e4533d67b96",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Rough.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Color.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Color.png",
+      "size": 22115990,
+      "sha256": "5890ba4255bf7ce41465c5ec8131d02aa04853480ceafa99dbee2106bdc15906",
+      "source_oid": "b4be550436ea636ae4408f443ed19b16dfb9253d",
+      "lfs_sha256": "5890ba4255bf7ce41465c5ec8131d02aa04853480ceafa99dbee2106bdc15906",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Color.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Normal.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Normal.png",
+      "size": 11588550,
+      "sha256": "9082f2f18db24a5e9d92282aab6b01c930d9d1d1d97825540e7cb7465f561b94",
+      "source_oid": "67f5c1961b9d9228da57422c28f8da8c561528fc",
+      "lfs_sha256": "9082f2f18db24a5e9d92282aab6b01c930d9d1d1d97825540e7cb7465f561b94",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Normal.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Rough.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Rough.png",
+      "size": 7578363,
+      "sha256": "52246dd49107cec33307654ae1021b88cd65af53069b9e235f703aa34f90be7b",
+      "source_oid": "2ca3ac76f59da1b871fad128f9aa45e49a1d4169",
+      "lfs_sha256": "52246dd49107cec33307654ae1021b88cd65af53069b9e235f703aa34f90be7b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Rough.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Color.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Color.png",
+      "size": 4639472,
+      "sha256": "f1705e778fe56e1b22f86d7e4fb8e12def7e5e0a1c053be46db5100fec093861",
+      "source_oid": "cfb729c918dd482f6e9b982460d045f02c733537",
+      "lfs_sha256": "f1705e778fe56e1b22f86d7e4fb8e12def7e5e0a1c053be46db5100fec093861",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Color.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Normal.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Normal.png",
+      "size": 304449,
+      "sha256": "67eac4ffbea3538fcf40a44c63abfa432517c78895c5537396dea7b87cca7f7c",
+      "source_oid": "de7af6d585058e742c094632bc78afa378da2a3b",
+      "lfs_sha256": "67eac4ffbea3538fcf40a44c63abfa432517c78895c5537396dea7b87cca7f7c",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Normal.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Rough.png",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Rough.png",
+      "size": 8055045,
+      "sha256": "9f94f83edcfb93a03f79df531db6f5237fceb20eacee46c0cb8c07c1ed66c86e",
+      "source_oid": "02a686257852bc5c59550c21ece05bb8f7d06296",
+      "lfs_sha256": "9f94f83edcfb93a03f79df531db6f5237fceb20eacee46c0cb8c07c1ed66c86e",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Rough.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/SubUSDs/textures/abandoned_parking_4k.hdr",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/abandoned_parking_4k.hdr",
+      "size": 25661358,
+      "sha256": "3797789e0e71990f3129c5ebdd052883c458b5834845a239d8c822f5a577a389",
+      "source_oid": "31149296a7f9bda36c1fa9a3c8ee8a8cfd0cf081",
+      "lfs_sha256": "3797789e0e71990f3129c5ebdd052883c458b5834845a239d8c822f5a577a389",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/SubUSDs/textures/abandoned_parking_4k.hdr"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Room/Simple_Room_nolight/simple_room_nolight.usd",
+      "dataset_path": "Assets/Room/Simple_Room_nolight/simple_room_nolight.usd",
+      "size": 2206556,
+      "sha256": "699c27f4a28af012a8e6fb7e5daaab9f87e0a6fcb6fa874912e73a70fe48e88d",
+      "source_oid": "34089b17cd3c9abf181e4395c5bb1a65fe9b9db4",
+      "lfs_sha256": "699c27f4a28af012a8e6fb7e5daaab9f87e0a6fcb6fa874912e73a70fe48e88d",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Room/Simple_Room_nolight/simple_room_nolight.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0122/Mahogany_Planks.mdl",
+      "dataset_path": "Assets/Material/material_0122/Mahogany_Planks.mdl",
+      "size": 1940,
+      "sha256": "c3c19fec59419b77a73deb0dfca6f8303fa6629af1ad93b8f4d792da8131b4cb",
+      "source_oid": "22544b6ca1776950ef6e15cb245fe549a35505f5",
+      "lfs_sha256": "c3c19fec59419b77a73deb0dfca6f8303fa6629af1ad93b8f4d792da8131b4cb",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0122/Mahogany_Planks.mdl"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0122/Mahogany_Planks_BaseColor.png",
+      "dataset_path": "Assets/Material/material_0122/Mahogany_Planks_BaseColor.png",
+      "size": 5750346,
+      "sha256": "d3e69dacd264d481738b2a995ad793531515a153ec8a168e5c4b6d5a4dfb38ec",
+      "source_oid": "f4c49eb4237090a6e3a487a4b0a1671b8e65371b",
+      "lfs_sha256": "d3e69dacd264d481738b2a995ad793531515a153ec8a168e5c4b6d5a4dfb38ec",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0122/Mahogany_Planks_BaseColor.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0122/Mahogany_Planks_N.png",
+      "dataset_path": "Assets/Material/material_0122/Mahogany_Planks_N.png",
+      "size": 5656449,
+      "sha256": "04b0e9d1611c4e1722085e15299197c69d9f813f0b77e96b476fc04b38407edb",
+      "source_oid": "a722188af0b88e907fee8c73e013bd3b10fdb457",
+      "lfs_sha256": "04b0e9d1611c4e1722085e15299197c69d9f813f0b77e96b476fc04b38407edb",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0122/Mahogany_Planks_N.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0122/Mahogany_Planks_ORM.png",
+      "dataset_path": "Assets/Material/material_0122/Mahogany_Planks_ORM.png",
+      "size": 6246551,
+      "sha256": "5fe20889ad4737833ca2a4425aedf28c1bf34a0d1730827bf4f0403482404797",
+      "source_oid": "27de5e7cc8ec3ad9ff88298262b1b761aa83e3ac",
+      "lfs_sha256": "5fe20889ad4737833ca2a4425aedf28c1bf34a0d1730827bf4f0403482404797",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0122/Mahogany_Planks_ORM.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/Wood_Tiles_Fineline.mdl",
+      "dataset_path": "Assets/Material/material_0564/Wood_Tiles_Fineline.mdl",
+      "size": 123967,
+      "sha256": "60ca84bd62482b1f444f5fefab4ae74a2fa4e6b3304a08142accc50575d6be31",
+      "source_oid": "fd6de147a278f6f5a07084787a48d056783b67b4",
+      "lfs_sha256": "60ca84bd62482b1f444f5fefab4ae74a2fa4e6b3304a08142accc50575d6be31",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/Wood_Tiles_Fineline.mdl"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/brickbond_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "dataset_path": "Assets/Material/material_0564/brickbond_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "size": 5190594,
+      "sha256": "72708e20c100534f06761e90010e339b21807c03ab5339fdc0f6c70298aa34b2",
+      "source_oid": "ad3bdab1fb785e59aefdd3de8d2953c0723103f0",
+      "lfs_sha256": "72708e20c100534f06761e90010e339b21807c03ab5339fdc0f6c70298aa34b2",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/brickbond_R_edgewear_G_gaps_B_gaps_rough.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/brickbond_R_id_G_offs_B_rotation.png",
+      "dataset_path": "Assets/Material/material_0564/brickbond_R_id_G_offs_B_rotation.png",
+      "size": 61671,
+      "sha256": "9fd00d71ac34a2bc3ae995a93f3b3b4bef47c4a9b672ed5eec66c1a8af8b8894",
+      "source_oid": "b9c77ea1bd762da262faa40a889232f0a59c40ca",
+      "lfs_sha256": "9fd00d71ac34a2bc3ae995a93f3b3b4bef47c4a9b672ed5eec66c1a8af8b8894",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/brickbond_R_id_G_offs_B_rotation.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/brickbond_norm.png",
+      "dataset_path": "Assets/Material/material_0564/brickbond_norm.png",
+      "size": 5097857,
+      "sha256": "36f065ec0cc3be3632cd9855942e0022e651ea2704c5eb4b3c93914679eaac46",
+      "source_oid": "b3b8fbdfb97ce7d9a520725e29f292116abcec83",
+      "lfs_sha256": "36f065ec0cc3be3632cd9855942e0022e651ea2704c5eb4b3c93914679eaac46",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/brickbond_norm.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/chantilly_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "dataset_path": "Assets/Material/material_0564/chantilly_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "size": 5192773,
+      "sha256": "2e0cabf2d39d63984f8dc6b45304b1d6dce0fa7b462ba5cda17a564c63c13ba2",
+      "source_oid": "6c9e10385cc3fcfe5232fef409e7d8ec79706026",
+      "lfs_sha256": "2e0cabf2d39d63984f8dc6b45304b1d6dce0fa7b462ba5cda17a564c63c13ba2",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/chantilly_R_edgewear_G_gaps_B_gaps_rough.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/chantilly_R_id_G_offs_B_rotation.png",
+      "dataset_path": "Assets/Material/material_0564/chantilly_R_id_G_offs_B_rotation.png",
+      "size": 165856,
+      "sha256": "3eac1bf2d9fefaba86c8160cdc1413206682c7eee1b92ae78e790ac7fcf49dd8",
+      "source_oid": "b10d7021e2e61d1677a33323a1afd01630d95735",
+      "lfs_sha256": "3eac1bf2d9fefaba86c8160cdc1413206682c7eee1b92ae78e790ac7fcf49dd8",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/chantilly_R_id_G_offs_B_rotation.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/chantilly_norm.png",
+      "dataset_path": "Assets/Material/material_0564/chantilly_norm.png",
+      "size": 5219533,
+      "sha256": "a49b4ddd3eb9d1aca27491dc5a46ee821f26adebc8c50a5d7c04d8cf8d4d7bb4",
+      "source_oid": "4d47924ff6d6d5646d66d403b0eb22e384f9fdf9",
+      "lfs_sha256": "a49b4ddd3eb9d1aca27491dc5a46ee821f26adebc8c50a5d7c04d8cf8d4d7bb4",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/chantilly_norm.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/chevron_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "dataset_path": "Assets/Material/material_0564/chevron_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "size": 5561847,
+      "sha256": "3a7cded4f69a5bf02630fbd6e68d177d6ca31f73dcafe5125efdf3ed77d8f235",
+      "source_oid": "abfbf377deb53b57b2dc852c55741787d83beb97",
+      "lfs_sha256": "3a7cded4f69a5bf02630fbd6e68d177d6ca31f73dcafe5125efdf3ed77d8f235",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/chevron_R_edgewear_G_gaps_B_gaps_rough.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/chevron_R_id_G_offs_B_rotation.png",
+      "dataset_path": "Assets/Material/material_0564/chevron_R_id_G_offs_B_rotation.png",
+      "size": 253093,
+      "sha256": "a8672aa9e976b6f1f4414269e05b09eef306c75d8ac8e711f8daa2b617213c3f",
+      "source_oid": "773f17e791b8ec3ef817652f35d2d10e057043b3",
+      "lfs_sha256": "a8672aa9e976b6f1f4414269e05b09eef306c75d8ac8e711f8daa2b617213c3f",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/chevron_R_id_G_offs_B_rotation.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/chevron_norm.png",
+      "dataset_path": "Assets/Material/material_0564/chevron_norm.png",
+      "size": 7660298,
+      "sha256": "efcf37cdd9bd301b9e3513f3df53cbc9f0e74ca6ec7db8d2be6047ae893b6257",
+      "source_oid": "385c806fdb22cf9d6593ee94e08264c0ddde5cc9",
+      "lfs_sha256": "efcf37cdd9bd301b9e3513f3df53cbc9f0e74ca6ec7db8d2be6047ae893b6257",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/chevron_norm.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/cubes_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "dataset_path": "Assets/Material/material_0564/cubes_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "size": 5282713,
+      "sha256": "7903a3bf94df642d678feec55c7798a16fd18bb8e3f50dff1873b4ebc7068400",
+      "source_oid": "ff0b3c61a7b7a7cb2f930c42b5a175bfc6b5e3d3",
+      "lfs_sha256": "7903a3bf94df642d678feec55c7798a16fd18bb8e3f50dff1873b4ebc7068400",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/cubes_R_edgewear_G_gaps_B_gaps_rough.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/cubes_R_id_G_offs_B_rotation.png",
+      "dataset_path": "Assets/Material/material_0564/cubes_R_id_G_offs_B_rotation.png",
+      "size": 188376,
+      "sha256": "9bdd0f5580f45c8112000f0ce338d0bf95cf9a91cf3851adddcff2ee7c42a53b",
+      "source_oid": "e9b891846cced81c763a667e9f0b53f0a50dae2c",
+      "lfs_sha256": "9bdd0f5580f45c8112000f0ce338d0bf95cf9a91cf3851adddcff2ee7c42a53b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/cubes_R_id_G_offs_B_rotation.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/cubes_norm.png",
+      "dataset_path": "Assets/Material/material_0564/cubes_norm.png",
+      "size": 5932734,
+      "sha256": "bc8219f0ac1573a4871777d26a773bccd4084e850f88e30a4b03fd1cec0f07be",
+      "source_oid": "70bb7bc477f08e2e561d70a5f72146e2657a11c3",
+      "lfs_sha256": "bc8219f0ac1573a4871777d26a773bccd4084e850f88e30a4b03fd1cec0f07be",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/cubes_norm.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/diagonal_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "dataset_path": "Assets/Material/material_0564/diagonal_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "size": 5507965,
+      "sha256": "ec63497a0ed3753608d8904a91abbad0bff232d1fa51ab5d2f7598a2e53f1481",
+      "source_oid": "d8d7d76fa63452c6ab7b1e19064fa018a3cf3147",
+      "lfs_sha256": "ec63497a0ed3753608d8904a91abbad0bff232d1fa51ab5d2f7598a2e53f1481",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/diagonal_R_edgewear_G_gaps_B_gaps_rough.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/diagonal_R_id_G_offs_B_rotation.png",
+      "dataset_path": "Assets/Material/material_0564/diagonal_R_id_G_offs_B_rotation.png",
+      "size": 278035,
+      "sha256": "95db350abe05f308e61f9e8ee81e8bfd926ae4a44105248b03dd2120fd2a551f",
+      "source_oid": "83aebabfc747811ac2f5ff7ffefb115bfbeedc8c",
+      "lfs_sha256": "95db350abe05f308e61f9e8ee81e8bfd926ae4a44105248b03dd2120fd2a551f",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/diagonal_R_id_G_offs_B_rotation.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/diagonal_norm.png",
+      "dataset_path": "Assets/Material/material_0564/diagonal_norm.png",
+      "size": 7421414,
+      "sha256": "0708f89b7dc534c9681783946bb01386a49d4d16afb417e16ac27b16f06e9c92",
+      "source_oid": "6640e26b29201fa290745b428753d432bb16f62c",
+      "lfs_sha256": "0708f89b7dc534c9681783946bb01386a49d4d16afb417e16ac27b16f06e9c92",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/diagonal_norm.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/fineline_diff.jpg",
+      "dataset_path": "Assets/Material/material_0564/fineline_diff.jpg",
+      "size": 2216725,
+      "sha256": "36f485d03362d1f853e73c617005e44e800608cb3616a71c8c7fd92e565ba605",
+      "source_oid": "85a3f40a54e61241477b9fc189b95324bb98e108",
+      "lfs_sha256": "36f485d03362d1f853e73c617005e44e800608cb3616a71c8c7fd92e565ba605",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/fineline_diff.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/fineline_norm.jpg",
+      "dataset_path": "Assets/Material/material_0564/fineline_norm.jpg",
+      "size": 2748933,
+      "sha256": "991f65d02adcb3c0b1fa285531dd478bfda2480bbc07009e7f1f44fb06c49bdb",
+      "source_oid": "346760da63b06237f4a98113d345e1e4c98995c7",
+      "lfs_sha256": "991f65d02adcb3c0b1fa285531dd478bfda2480bbc07009e7f1f44fb06c49bdb",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/fineline_norm.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/fineline_rough_detail.jpg",
+      "dataset_path": "Assets/Material/material_0564/fineline_rough_detail.jpg",
+      "size": 2583516,
+      "sha256": "882f61d1a41796829c3b8f919ec316331d7444b79f21341140ef567ecda71b2e",
+      "source_oid": "eefd0e57bd8306968af0828a793c5d5b134e8407",
+      "lfs_sha256": "882f61d1a41796829c3b8f919ec316331d7444b79f21341140ef567ecda71b2e",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/fineline_rough_detail.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/fineline_rough_grain.jpg",
+      "dataset_path": "Assets/Material/material_0564/fineline_rough_grain.jpg",
+      "size": 1592267,
+      "sha256": "534d2005cb09b2eb8c9ab730ead8483ac838aa204c3cf250650184ab70a0c038",
+      "source_oid": "5a5e19e752cc1667dc300e4c3e7faae924d32d94",
+      "lfs_sha256": "534d2005cb09b2eb8c9ab730ead8483ac838aa204c3cf250650184ab70a0c038",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/fineline_rough_grain.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/herringbone_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "dataset_path": "Assets/Material/material_0564/herringbone_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "size": 5509842,
+      "sha256": "f6d1d4db4b5d09f95f27e90fb17dbe60b8f4a9ab266d98bcd4ee9b0506480962",
+      "source_oid": "62938629e22adf7a02b8a96ac79c91b0c16505b7",
+      "lfs_sha256": "f6d1d4db4b5d09f95f27e90fb17dbe60b8f4a9ab266d98bcd4ee9b0506480962",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/herringbone_R_edgewear_G_gaps_B_gaps_rough.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/herringbone_R_id_G_offs_B_rotation.png",
+      "dataset_path": "Assets/Material/material_0564/herringbone_R_id_G_offs_B_rotation.png",
+      "size": 304083,
+      "sha256": "d9c4f7944ddcb9e6c919e4f2f044ab1efe9660042a568f142365e08a424194fd",
+      "source_oid": "9da42b1d90046303db83b56490ece5d77ec19fad",
+      "lfs_sha256": "d9c4f7944ddcb9e6c919e4f2f044ab1efe9660042a568f142365e08a424194fd",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/herringbone_R_id_G_offs_B_rotation.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/herringbone_norm.png",
+      "dataset_path": "Assets/Material/material_0564/herringbone_norm.png",
+      "size": 7592872,
+      "sha256": "e7b5c153686bfdfe25af7ed9820b2ae2bbd9b73986d51e85f326d7bde2d67b58",
+      "source_oid": "fe1e06b00f4907fa3ca58f72302e1313ca119a0e",
+      "lfs_sha256": "e7b5c153686bfdfe25af7ed9820b2ae2bbd9b73986d51e85f326d7bde2d67b58",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/herringbone_norm.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/mosaic_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "dataset_path": "Assets/Material/material_0564/mosaic_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "size": 5345943,
+      "sha256": "b6b9fb4c15e1ad3fe24783be2897c00447f3374433fd923e7a42bf4920fcf8ba",
+      "source_oid": "4b6635bc11e70d3106387b23632b2aac688d9308",
+      "lfs_sha256": "b6b9fb4c15e1ad3fe24783be2897c00447f3374433fd923e7a42bf4920fcf8ba",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/mosaic_R_edgewear_G_gaps_B_gaps_rough.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/mosaic_R_id_G_offs_B_rotation.png",
+      "dataset_path": "Assets/Material/material_0564/mosaic_R_id_G_offs_B_rotation.png",
+      "size": 74735,
+      "sha256": "1c4f6877c6be7b39bb705ee1a53c65691e23de2f66d5be524bac2b0890d7859a",
+      "source_oid": "04285efb57eeddeed4dfd1fe290603ac21391143",
+      "lfs_sha256": "1c4f6877c6be7b39bb705ee1a53c65691e23de2f66d5be524bac2b0890d7859a",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/mosaic_R_id_G_offs_B_rotation.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/mosaic_norm.png",
+      "dataset_path": "Assets/Material/material_0564/mosaic_norm.png",
+      "size": 5988778,
+      "sha256": "fdf922e6866e7e39fd4aa23e7f82374c1fcd5f1b65c17ffde7aa18eba457d8ec",
+      "source_oid": "199139c62fc98e5b0f2f312999dd6b99bd559a7e",
+      "lfs_sha256": "fdf922e6866e7e39fd4aa23e7f82374c1fcd5f1b65c17ffde7aa18eba457d8ec",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/mosaic_norm.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/stackbond_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "dataset_path": "Assets/Material/material_0564/stackbond_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "size": 5339370,
+      "sha256": "361f1c0bcd09e62fdce1fade132a4129e660efe17f3c610ecbff83a6c72a2b09",
+      "source_oid": "67654b48ce206cea96b3b23e7ca1d1cca4be897a",
+      "lfs_sha256": "361f1c0bcd09e62fdce1fade132a4129e660efe17f3c610ecbff83a6c72a2b09",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/stackbond_R_edgewear_G_gaps_B_gaps_rough.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/stackbond_R_id_G_offs_B_rotation.png",
+      "dataset_path": "Assets/Material/material_0564/stackbond_R_id_G_offs_B_rotation.png",
+      "size": 622237,
+      "sha256": "fb0d4cdde31299ff9b1c3a7ef65eb7b29a2c7c1e881f33f70131c37493a9b4f1",
+      "source_oid": "4ff3286575d0f7120afe4d07ec970ff5c8926a36",
+      "lfs_sha256": "fb0d4cdde31299ff9b1c3a7ef65eb7b29a2c7c1e881f33f70131c37493a9b4f1",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/stackbond_R_id_G_offs_B_rotation.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/stackbond_norm.png",
+      "dataset_path": "Assets/Material/material_0564/stackbond_norm.png",
+      "size": 5205492,
+      "sha256": "083c1c77a805a98d962d9c3d9066b8121c9513cb8bca941d2f1a20a7d012459e",
+      "source_oid": "5a1afb0ab7194b8c49fcffe9e749ae5f078de9f7",
+      "lfs_sha256": "083c1c77a805a98d962d9c3d9066b8121c9513cb8bca941d2f1a20a7d012459e",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/stackbond_norm.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/tiles_wood_R_rough_G_dents_B_spots.jpg",
+      "dataset_path": "Assets/Material/material_0564/tiles_wood_R_rough_G_dents_B_spots.jpg",
+      "size": 5318464,
+      "sha256": "73f07f9f0053a64f77123e0c2c6b7c04fb13c6c3845fbdb73a899c13e1416ad0",
+      "source_oid": "d9abc424636350e1ba6a86dfc77219b09e7c22a2",
+      "lfs_sha256": "73f07f9f0053a64f77123e0c2c6b7c04fb13c6c3845fbdb73a899c13e1416ad0",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/tiles_wood_R_rough_G_dents_B_spots.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/tiles_wood_orangepeel_norm.jpg",
+      "dataset_path": "Assets/Material/material_0564/tiles_wood_orangepeel_norm.jpg",
+      "size": 583443,
+      "sha256": "14b18dba2a5e4978a8d14cb1efd17e3a7a8c7ad5e5b3438ddc7d025c6453fbfe",
+      "source_oid": "965e21ba6fb80d237eef71127af86e8557b0d380",
+      "lfs_sha256": "14b18dba2a5e4978a8d14cb1efd17e3a7a8c7ad5e5b3438ddc7d025c6453fbfe",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/tiles_wood_orangepeel_norm.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/versailles_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "dataset_path": "Assets/Material/material_0564/versailles_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "size": 5489803,
+      "sha256": "7bf177cbb47fb36b44923ad36bad818f405604b6e1113119314f4e8291800cf1",
+      "source_oid": "7024f5c4212213abf1633c4ceaadf5ea3b657ff7",
+      "lfs_sha256": "7bf177cbb47fb36b44923ad36bad818f405604b6e1113119314f4e8291800cf1",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/versailles_R_edgewear_G_gaps_B_gaps_rough.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/versailles_R_id_G_offs_B_rotation.png",
+      "dataset_path": "Assets/Material/material_0564/versailles_R_id_G_offs_B_rotation.png",
+      "size": 164987,
+      "sha256": "bb6e5627e4bd516c16a2e14ee94b05e2e527697a7d7139dd87bdc79ac3f175e8",
+      "source_oid": "db046898ed8faa01f4cd8d7862e18a29acd1aa75",
+      "lfs_sha256": "bb6e5627e4bd516c16a2e14ee94b05e2e527697a7d7139dd87bdc79ac3f175e8",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/versailles_R_id_G_offs_B_rotation.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/versailles_norm.png",
+      "dataset_path": "Assets/Material/material_0564/versailles_norm.png",
+      "size": 6678546,
+      "sha256": "bd57efebab075c03b8f290d7c47651eee8650d04c650d0ca3fdd33b1e662d006",
+      "source_oid": "9edb45008853deab30294c2047db733b30ac9f44",
+      "lfs_sha256": "bd57efebab075c03b8f290d7c47651eee8650d04c650d0ca3fdd33b1e662d006",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/versailles_norm.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/woodstrip_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "dataset_path": "Assets/Material/material_0564/woodstrip_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "size": 5342612,
+      "sha256": "5fbe05e89f160fb283e17f621a33844ecc6b3abd555b43e94a1ff8f3b9d8a336",
+      "source_oid": "68ac4d4a21a6a069173137e1fa9887167c8887b8",
+      "lfs_sha256": "5fbe05e89f160fb283e17f621a33844ecc6b3abd555b43e94a1ff8f3b9d8a336",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/woodstrip_R_edgewear_G_gaps_B_gaps_rough.jpg"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/woodstrip_R_id_G_offs_B_rotation.png",
+      "dataset_path": "Assets/Material/material_0564/woodstrip_R_id_G_offs_B_rotation.png",
+      "size": 525457,
+      "sha256": "f57463c41a8cb21a1b69253d37c0d33b808d367f789765b2290d8fbff3e18c73",
+      "source_oid": "d9dd9b1f3cd4464d0b6aac87418df0cebc48a3e4",
+      "lfs_sha256": "f57463c41a8cb21a1b69253d37c0d33b808d367f789765b2290d8fbff3e18c73",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/woodstrip_R_id_G_offs_B_rotation.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Material/material_0564/woodstrip_norm.png",
+      "dataset_path": "Assets/Material/material_0564/woodstrip_norm.png",
+      "size": 5122769,
+      "sha256": "ff6c49a20fca5088736b8fa0cc2612a2f8225466824189af7f96df818481511a",
+      "source_oid": "9f50dbae9dc24eb37e799490aa1961f69c78093f",
+      "lfs_sha256": "ff6c49a20fca5088736b8fa0cc2612a2f8225466824189af7f96df818481511a",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Material/material_0564/woodstrip_norm.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Sensor/Camera/.thumbs/256x256/kinect.usd.png",
+      "dataset_path": "Assets/Sensor/Camera/.thumbs/256x256/kinect.usd.png",
+      "size": 14710,
+      "sha256": "b84af20b4bc69fe97f899f3c5b051ed0fbd054afddfaa52da09727e3801185e3",
+      "source_oid": "39cbcf46bcd4e0680e41e316d015b7e54cfd2eb5",
+      "lfs_sha256": "b84af20b4bc69fe97f899f3c5b051ed0fbd054afddfaa52da09727e3801185e3",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Sensor/Camera/.thumbs/256x256/kinect.usd.png"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Sensor/Camera/d435/configuration/d435_base.usd",
+      "dataset_path": "Assets/Sensor/Camera/d435/configuration/d435_base.usd",
+      "size": 16722445,
+      "sha256": "ae411320e9dfee5a9105802ba82fcdb4ab62d4c36912fc55ae33f488a0c97107",
+      "source_oid": "897e6dcc052122f484d92df353272171c64592a6",
+      "lfs_sha256": "ae411320e9dfee5a9105802ba82fcdb4ab62d4c36912fc55ae33f488a0c97107",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Sensor/Camera/d435/configuration/d435_base.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Sensor/Camera/d435/configuration/d435_physics.usd",
+      "dataset_path": "Assets/Sensor/Camera/d435/configuration/d435_physics.usd",
+      "size": 1262,
+      "sha256": "35e2166c1eff8bb1cdf6114ca45176d31f0f486fc682c301253177da5002c813",
+      "source_oid": "f0fd48eff254b4f477957e7d49b2201fab44037c",
+      "lfs_sha256": "35e2166c1eff8bb1cdf6114ca45176d31f0f486fc682c301253177da5002c813",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Sensor/Camera/d435/configuration/d435_physics.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Sensor/Camera/d435/configuration/d435_robot.usd",
+      "dataset_path": "Assets/Sensor/Camera/d435/configuration/d435_robot.usd",
+      "size": 1092,
+      "sha256": "a9f55686fcf197a1819f592fc025b79abc9d388fd3ce1889acf4ab5bb1160c51",
+      "source_oid": "b87dc70137f0a409e493c7f1c49a93016f41aa3f",
+      "lfs_sha256": "a9f55686fcf197a1819f592fc025b79abc9d388fd3ce1889acf4ab5bb1160c51",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Sensor/Camera/d435/configuration/d435_robot.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Sensor/Camera/d435/configuration/d435_sensor.usd",
+      "dataset_path": "Assets/Sensor/Camera/d435/configuration/d435_sensor.usd",
+      "size": 657,
+      "sha256": "1855185cfd6c99ec7c07d11c1830a1192f6c6fca440222a2cf74b0f2c0c9a927",
+      "source_oid": "d016be57d4c944bbc896213b2885d7349d9faf62",
+      "lfs_sha256": "1855185cfd6c99ec7c07d11c1830a1192f6c6fca440222a2cf74b0f2c0c9a927",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Sensor/Camera/d435/configuration/d435_sensor.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Sensor/Camera/d435/d435.usd",
+      "dataset_path": "Assets/Sensor/Camera/d435/d435.usd",
+      "size": 3983,
+      "sha256": "e362c184d7dc445510b2513d1b8d379131af1a23708866cffdd1632175c5b65b",
+      "source_oid": "7bff5e675b00cef42885fb22b2b7ae575085454e",
+      "lfs_sha256": "e362c184d7dc445510b2513d1b8d379131af1a23708866cffdd1632175c5b65b",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Sensor/Camera/d435/d435.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Sensor/Camera/kinect.usd",
+      "dataset_path": "Assets/Sensor/Camera/kinect.usd",
+      "size": 6296680,
+      "sha256": "eef0dbe023189bd36454d9bc28eaeb9a72a0e03438ae5af67453cc580498df64",
+      "source_oid": "69cb5afe729101345e4d0813ba83c5faea62a890",
+      "lfs_sha256": "eef0dbe023189bd36454d9bc28eaeb9a72a0e03438ae5af67453cc580498df64",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Sensor/Camera/kinect.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Sensor/Camera/realsense.usd",
+      "dataset_path": "Assets/Sensor/Camera/realsense.usd",
+      "size": 4452170,
+      "sha256": "faa959e07afe6acfb53e2330cc5aca5643ab6e950503ce782c1304552d393594",
+      "source_oid": "cb4723b8b25eee281b69dd1ec8b3f97e3e694ce2",
+      "lfs_sha256": "faa959e07afe6acfb53e2330cc5aca5643ab6e950503ce782c1304552d393594",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Sensor/Camera/realsense.usd"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Background/brown_photostudio_02_4k.hdr",
+      "dataset_path": "Assets/Background/brown_photostudio_02_4k.hdr",
+      "size": 25433817,
+      "sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+      "source_oid": "2675a714abb522a70cc374898fa0a9a59f9f365b",
+      "lfs_sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Background/brown_photostudio_02_4k.hdr"
+    },
+    {
+      "path": "foundation/RoboDojo/Assets/Eval_Layout/RoboDojo/arx_x5/1/stack_blocks_0.json",
+      "dataset_path": "Assets/Eval_Layout/RoboDojo/arx_x5/1/stack_blocks_0.json",
+      "size": 5178,
+      "sha256": "15e3dda8026818ab1a40fe9aeb26d56ecb81416b04e2c46c23927761501d6376",
+      "source_oid": "1a947b126080dcab54d944feb65b13fd6cb0c081",
+      "lfs_sha256": "15e3dda8026818ab1a40fe9aeb26d56ecb81416b04e2c46c23927761501d6376",
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/Assets/Eval_Layout/RoboDojo/arx_x5/1/stack_blocks_0.json"
+    },
+    {
+      "path": "configs/asset-notices/README.md",
+      "dataset_path": "README.md",
+      "size": 28,
+      "sha256": "98b45ea81164d1e1a1dd82255207053b15cd6c69d922a1c5cf3387ce604d4b74",
+      "source_oid": "154df8298fab5ecf322016157858e08cd1bccbe1",
+      "lfs_sha256": null,
+      "url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/resolve/269457a3b42d8d0ae69898a601f2c1487c2f826e/README.md"
+    }
+  ]
+}

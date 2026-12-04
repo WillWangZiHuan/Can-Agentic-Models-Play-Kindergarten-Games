@@ -1,0 +1,3 @@
+[submodule "robodojo"]
+	path = foundation/RoboDojo
+	url = https://github.com/WillWangZiHuan/RoboDojo.git

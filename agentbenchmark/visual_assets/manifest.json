@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "file": "fineline_diff.jpg",
+      "source": "foundation/RoboDojo/Assets/Material/material_0564/fineline_diff.jpg",
+      "sha256": "36f485d03362d1f853e73c617005e44e800608cb3616a71c8c7fd92e565ba605"
+    },
+    {
+      "file": "fineline_norm.jpg",
+      "source": "foundation/RoboDojo/Assets/Material/material_0564/fineline_norm.jpg",
+      "sha256": "991f65d02adcb3c0b1fa285531dd478bfda2480bbc07009e7f1f44fb06c49bdb"
+    }
+  ],
+  "edited": false,
+  "generated": [
+    {
+      "file": "household_labels.png",
+      "generator": "OpenAI image_gen",
+      "purpose": "Fictional food-package print atlas",
+      "sha256": "e8cf3141189f8766b9c4ae03bd19b5b78fe612bdb2f3736e92ff34382dda996a"
+    },
+    {
+      "file": "household_coffee.png",
+      "generator": "OpenAI image_gen",
+      "purpose": "Transparent dried-coffee surface decal",
+      "sha256": "f35db15a43c249087726d3284aac4deb024dc1f7970b9df37297a9c3d5faf141"
+    }
+  ]
+}

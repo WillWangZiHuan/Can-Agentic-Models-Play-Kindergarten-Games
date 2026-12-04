@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "RoboLudus"
+version = "0.1.0"
+description = "Tabletop manipulation tasks, robot control and physics-based evaluation"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+model = ["httpx>=0.27,<1", "Pillow>=10", "certifi"]
+dev = ["pytest>=8", "matplotlib>=3.8", "scipy>=1.11", "usd-core>=25", "transforms3d>=0.4.2,<0.5", "imageio-ffmpeg>=0.5"]
+native = ["scipy>=1.11,<2", "transforms3d>=0.4.2,<0.5", "Pillow>=10", "imageio-ffmpeg>=0.5", "omegaconf>=2.3,<2.4", "certifi"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agentbenchmark*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+agentbenchmark = ["visual_assets/*", "visual_assets/models/*", "visual_assets/pbr/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

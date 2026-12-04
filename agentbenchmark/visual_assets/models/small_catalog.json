@@ -1,0 +1,44 @@
+{
+  "rods": {
+    "ball_00": "small_e4d77990463b",
+    "ball_01": "small_e4d77990463b",
+    "ball_02": "small_e4d77990463b",
+    "ball_03": "small_e4d77990463b",
+    "ball_04": "small_e4d77990463b",
+    "ball_05": "small_e4d77990463b"
+  },
+  "catch": {
+    "ball_00": "small_af21330a8a55",
+    "ball_01": "small_af21330a8a55",
+    "ball_02": "small_af21330a8a55",
+    "ball_03": "small_af21330a8a55",
+    "ball_04": "small_af21330a8a55",
+    "ball_05": "small_af21330a8a55",
+    "ball_06": "small_af21330a8a55"
+  },
+  "carry": {
+    "ball_00": "small_6226f3f01ccb"
+  },
+  "goalkeeper": {
+    "ball_00": "small_6ce959c74a5f"
+  },
+  "curling": {
+    "puck_00": "small_de1fb496ffc6",
+    "puck_01": "small_b36f6d4ba3cd",
+    "puck_02": "small_0be1a638ab77"
+  },
+  "sweep": {
+    "crumb_00": "small_1ef806033f3e",
+    "crumb_01": "small_8fae0673af49",
+    "crumb_02": "small_24321546829b",
+    "crumb_03": "small_1ef806033f3e",
+    "crumb_04": "small_8fae0673af49",
+    "crumb_05": "small_24321546829b",
+    "crumb_06": "small_1ef806033f3e",
+    "crumb_07": "small_8fae0673af49",
+    "crumb_08": "small_24321546829b",
+    "crumb_09": "small_1ef806033f3e",
+    "crumb_10": "small_8fae0673af49",
+    "crumb_11": "small_24321546829b"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "robodojo": {
+    "repository": "https://github.com/WillWangZiHuan/RoboDojo.git",
+    "commit": "c639beb77097bdc15ac7553260c338bedf450802"
+  },
+  "native_python": "3.11",
+  "native_packages": {
+    "isaacsim": "5.1.0.0"
+  },
+  "platform": "Linux x86_64 with NVIDIA GPU",
+  "observation_contract": "rgb-calibrated-pilot-v1",
+  "native_release_validation": "pending; source extraction has not been rerun on GPU",
+  "assets": {
+    "repository": "RoboDojo-Benchmark/RoboDojo",
+    "revision": "269457a3b42d8d0ae69898a601f2c1487c2f826e",
+    "license_metadata": "apache-2.0",
+    "distribution": "download separately from original dataset; no assets bundled"
+  },
+  "submodules": {
+    "third_party/IsaacLab": "afca7b09d60d8beb9c1cb28b43066499940b969b",
+    "third_party/curobo": "d17b54ce32cba095c0b000c4c58777075d11de0e"
+  },
+  "native_source_packages": {
+    "isaaclab": {
+      "path": "third_party/IsaacLab/source/isaaclab",
+      "version": "0.54.3"
+    },
+    "isaaclab_assets": {
+      "path": "third_party/IsaacLab/source/isaaclab_assets",
+      "version": "0.2.4"
+    },
+    "isaaclab_tasks": {
+      "path": "third_party/IsaacLab/source/isaaclab_tasks",
+      "version": "0.11.14"
+    },
+    "isaaclab_rl": {
+      "path": "third_party/IsaacLab/source/isaaclab_rl",
+      "version": "0.5.0"
+    }
+  }
+}

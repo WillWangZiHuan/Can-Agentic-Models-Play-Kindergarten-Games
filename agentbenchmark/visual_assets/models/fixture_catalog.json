@@ -1,0 +1,77 @@
+{
+  "jenga": {
+    "pusher": "fixture_8653187172b2"
+  },
+  "cantilever": {
+    "start_board": "fixture_62557b3a30c0"
+  },
+  "rods": {
+    "catch_floor": "fixture_116de12cbd33"
+  },
+  "rocker": {
+    "post_0": "fixture_bf81a208cd94",
+    "post_1": "fixture_b82eb4dcf407",
+    "deck": "fixture_f1425b1d688f"
+  },
+  "catch": {
+    "reject_bin": "fixture_6e6b5dd6f956",
+    "slide_underrail_0": "fixture_85ca2201cbeb",
+    "slide_underrail_2": "fixture_92a1271282e1",
+    "slide_crossbeam_0": "fixture_d0e39c513cd3",
+    "slide_leg_0_0": "fixture_c672085dcf88",
+    "slide_foot_0_0": "fixture_b36a2fcb7bd3",
+    "slide_leg_0_2": "fixture_5dd8ba042948",
+    "slide_foot_0_2": "fixture_ffd2051431c2",
+    "slide_crossbeam_1": "fixture_6d132f22ef87",
+    "slide_leg_1_0": "fixture_cb095dcaa632",
+    "slide_foot_1_0": "fixture_49141d5501e5",
+    "slide_leg_1_2": "fixture_878f8f471575",
+    "slide_foot_1_2": "fixture_df9eca8f0ecc",
+    "gate_00": "fixture_d883c6ee9308",
+    "slide_bearing_00": "fixture_4a3d9fd7b973",
+    "gate_01": "fixture_6e94edf45776",
+    "slide_bearing_01": "fixture_6ae427939c0d",
+    "gate_02": "fixture_37f43b71f624",
+    "slide_bearing_02": "fixture_86b3736f7835",
+    "gate_03": "fixture_67f8c85dac53",
+    "slide_bearing_03": "fixture_242ed88c9733",
+    "gate_04": "fixture_7ffeb478cff8",
+    "slide_bearing_04": "fixture_cbe5afc2f51d",
+    "gate_05": "fixture_112b5e57c507",
+    "slide_bearing_05": "fixture_466364a2bc65",
+    "gate_06": "fixture_7a563caf89ef",
+    "slide_bearing_06": "fixture_16ade0ab0eb8"
+  },
+  "train": {
+    "rail_0": "fixture_fde9990958d2",
+    "rail_2": "fixture_643f5101b1d9",
+    "unload_station": "fixture_a83fc9778e61"
+  },
+  "goalkeeper": {
+    "board_0": "fixture_e64b3074f0c6",
+    "board_2": "fixture_6c80d8316ba2",
+    "goalpost_0": "fixture_93bfbbaaa4bf",
+    "goalpost_2": "fixture_db8d2b494872",
+    "crossbar": "fixture_580403b995c6",
+    "goal_catcher": "fixture_70b2f8f4bbeb",
+    "goal_net": "fixture_0710d240f8d6",
+    "paddle_rest": "fixture_3367bc2b7d05"
+  },
+  "curling": {
+    "rail_0": "fixture_cdfa92453f6e",
+    "rail_2": "fixture_8214ce2c935c",
+    "pusher_rest": "fixture_fba0a131f04d"
+  },
+  "carry": {
+    "spoon_rest": "fixture_ad58edebe845",
+    "finish": "fixture_25c7e094552c",
+    "obstacle_l": "fixture_f35e245cd81c",
+    "obstacle_r": "fixture_e405c1b5feaf"
+  },
+  "push": {
+    "pusher_rest": "fixture_7314b173fbb8"
+  },
+  "wipe": {
+    "staging_tray": "fixture_7067aa8758e9"
+  }
+}

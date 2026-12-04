@@ -1,0 +1,386 @@
+{
+  "task": "jenga",
+  "seed": 0,
+  "budget": 45,
+  "controller": "fixed_public_robot_commands",
+  "minimum_score": 0.001,
+  "require_success": false,
+  "requests": [
+    {
+      "op": "observe"
+    },
+    {
+      "op": "gripper",
+      "arm": "left_arm",
+      "opening": 0.5
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.26,
+        -0.24,
+        0.9
+      ],
+      "yaw_degrees": -90,
+      "tilt_degrees": 60
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.26,
+        -0.32,
+        0.782
+      ],
+      "yaw_degrees": -90,
+      "tilt_degrees": 60
+    },
+    {
+      "op": "gripper",
+      "arm": "left_arm",
+      "opening": 0
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.26,
+        -0.24,
+        0.9
+      ],
+      "yaw_degrees": -90,
+      "tilt_degrees": 60
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.17,
+        -0.16,
+        0.9595
+      ],
+      "yaw_degrees": -90,
+      "tilt_degrees": 60
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.16,
+        -0.16,
+        0.9595
+      ],
+      "yaw_degrees": -90,
+      "tilt_degrees": 60
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.15,
+        -0.16,
+        0.9595
+      ],
+      "yaw_degrees": -90,
+      "tilt_degrees": 60
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.14,
+        -0.16,
+        0.9595
+      ],
+      "yaw_degrees": -90,
+      "tilt_degrees": 60
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.13,
+        -0.16,
+        0.9595
+      ],
+      "yaw_degrees": -90,
+      "tilt_degrees": 60
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.12,
+        -0.16,
+        0.9595
+      ],
+      "yaw_degrees": -90,
+      "tilt_degrees": 60
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.11,
+        -0.16,
+        0.9595
+      ],
+      "yaw_degrees": -90,
+      "tilt_degrees": 60
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.097,
+        -0.16,
+        0.9595
+      ],
+      "tilt_degrees": 60,
+      "yaw_degrees": -90
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.12,
+        -0.16,
+        0.9595
+      ],
+      "tilt_degrees": 60,
+      "yaw_degrees": -90
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.14,
+        -0.16,
+        0.9595
+      ],
+      "tilt_degrees": 60,
+      "yaw_degrees": -90
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.16,
+        -0.16,
+        0.9595
+      ],
+      "tilt_degrees": 60,
+      "yaw_degrees": -90
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.18,
+        -0.16,
+        0.9595
+      ],
+      "tilt_degrees": 60,
+      "yaw_degrees": -90
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.26,
+        -0.24,
+        0.9
+      ],
+      "tilt_degrees": 60,
+      "yaw_degrees": -90
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.26,
+        -0.32,
+        0.782
+      ],
+      "yaw_degrees": -90,
+      "tilt_degrees": 60
+    },
+    {
+      "op": "gripper",
+      "arm": "left_arm",
+      "opening": 0.5
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.26,
+        -0.32,
+        0.802
+      ],
+      "tilt_degrees": 60,
+      "yaw_degrees": -90
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.26,
+        -0.24,
+        0.9
+      ],
+      "yaw_degrees": -90,
+      "tilt_degrees": 60
+    },
+    {
+      "op": "gripper",
+      "arm": "right_arm",
+      "opening": 1
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.065,
+        -0.16,
+        1.065
+      ],
+      "tilt_degrees": 90,
+      "yaw_degrees": 90
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.065,
+        -0.16,
+        0.9595
+      ],
+      "tilt_degrees": 90,
+      "yaw_degrees": 90
+    },
+    {
+      "op": "gripper",
+      "arm": "right_arm",
+      "opening": 0
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.085,
+        -0.16,
+        0.9595
+      ],
+      "tilt_degrees": 90,
+      "yaw_degrees": 90
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.105,
+        -0.16,
+        0.9595
+      ],
+      "tilt_degrees": 90,
+      "yaw_degrees": 90
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.11,
+        -0.16,
+        0.9595
+      ],
+      "tilt_degrees": 90,
+      "yaw_degrees": 90
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.11,
+        -0.16,
+        1.065
+      ],
+      "tilt_degrees": 90,
+      "yaw_degrees": 90
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.027,
+        -0.1854,
+        1.065
+      ],
+      "tilt_degrees": 90,
+      "yaw_degrees": 90
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.027,
+        -0.1854,
+        1.0505
+      ],
+      "tilt_degrees": 90,
+      "yaw_degrees": 90
+    },
+    {
+      "op": "gripper",
+      "arm": "right_arm",
+      "opening": 1
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.027,
+        -0.1854,
+        1.065
+      ],
+      "tilt_degrees": 90,
+      "yaw_degrees": 90
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.11,
+        -0.16,
+        1.065
+      ],
+      "tilt_degrees": 90,
+      "yaw_degrees": 90
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.11,
+        -0.16,
+        1.065
+      ],
+      "tilt_degrees": 60,
+      "yaw_degrees": 90
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.24,
+        -0.3,
+        0.96
+      ]
+    },
+    {
+      "op": "submit",
+      "reason": "Scripted task demonstration"
+    }
+  ]
+}

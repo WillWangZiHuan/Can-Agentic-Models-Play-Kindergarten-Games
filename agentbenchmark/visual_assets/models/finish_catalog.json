@@ -1,0 +1,54 @@
+{
+  "catch": {
+    "slide_clear": "finished_slide_clear",
+    "slide_wall_l": "finished_slide_wall_l",
+    "slide_wall_r": "finished_slide_wall_r",
+    "table": "finished_table"
+  },
+  "rods": {
+    "wall_tube": "finished_wall_tube",
+    "table": "finished_table"
+  },
+  "goalkeeper": {
+    "pitch": "finished_pitch",
+    "table": "finished_table"
+  },
+  "curling": {
+    "rink": "finished_rink",
+    "table": "finished_table"
+  },
+  "push": {
+    "mat": "finished_mat",
+    "table": "finished_table"
+  },
+  "tower": {
+    "table": "finished_table"
+  },
+  "jenga": {
+    "table": "finished_table"
+  },
+  "cantilever": {
+    "table": "finished_table"
+  },
+  "rocker": {
+    "table": "finished_table"
+  },
+  "domino": {
+    "table": "finished_table"
+  },
+  "train": {
+    "table": "finished_table"
+  },
+  "carry": {
+    "table": "finished_table"
+  },
+  "wipe": {
+    "table": "finished_table"
+  },
+  "grocery": {
+    "table": "finished_table"
+  },
+  "sweep": {
+    "table": "finished_table"
+  }
+}

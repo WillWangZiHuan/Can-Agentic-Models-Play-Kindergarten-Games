@@ -1,0 +1,463 @@
+{
+  "task": "pendulums",
+  "seed": 0,
+  "budget": 100,
+  "controller": "fixed_public_robot_commands",
+  "minimum_score": 0.7,
+  "require_success": true,
+  "requests": [
+    {
+      "op": "act",
+      "control": {
+        "left_arm_joint_state": {
+          "position": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "left_ee_joint_state": {
+          "position": [
+            0.044,
+            0.044
+          ]
+        },
+        "right_arm_joint_state": {
+          "position": [
+            0.72027056,
+            0.74764939,
+            0.11915882,
+            0.62849269,
+            0.72026689,
+            1.54e-06
+          ]
+        },
+        "right_ee_joint_state": {
+          "position": [
+            0.044,
+            0.044
+          ]
+        }
+      },
+      "physics_steps": 144
+    },
+    {
+      "op": "act",
+      "control": {
+        "left_arm_joint_state": {
+          "position": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "left_ee_joint_state": {
+          "position": [
+            0.044,
+            0.044
+          ]
+        },
+        "right_arm_joint_state": {
+          "position": [
+            1.44054111,
+            1.49529879,
+            0.23831763,
+            1.25698539,
+            1.44053379,
+            3.08e-06
+          ]
+        },
+        "right_ee_joint_state": {
+          "position": [
+            0.044,
+            0.044
+          ]
+        }
+      },
+      "physics_steps": 144
+    },
+    {
+      "op": "act",
+      "control": {
+        "left_arm_joint_state": {
+          "position": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "left_ee_joint_state": {
+          "position": [
+            0.041,
+            0.041
+          ]
+        },
+        "right_arm_joint_state": {
+          "position": [
+            1.29337674,
+            1.52143449,
+            0.26110585,
+            1.26032992,
+            1.2933694,
+            6.02e-06
+          ]
+        },
+        "right_ee_joint_state": {
+          "position": [
+            0.041,
+            0.041
+          ]
+        }
+      },
+      "physics_steps": 105
+    },
+    {
+      "op": "act",
+      "control": {
+        "left_arm_joint_state": {
+          "position": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "left_ee_joint_state": {
+          "position": [
+            0.0068,
+            0.0068
+          ]
+        },
+        "right_arm_joint_state": {
+          "position": [
+            1.29337674,
+            1.52143449,
+            0.26110585,
+            1.26032992,
+            1.2933694,
+            6.02e-06
+          ]
+        },
+        "right_ee_joint_state": {
+          "position": [
+            0.0068,
+            0.0068
+          ]
+        }
+      },
+      "physics_steps": 55
+    },
+    {
+      "op": "act",
+      "control": {
+        "left_arm_joint_state": {
+          "position": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "left_ee_joint_state": {
+          "position": [
+            0.0068,
+            0.0068
+          ]
+        },
+        "right_arm_joint_state": {
+          "position": [
+            1.33643526,
+            1.65536216,
+            0.39986762,
+            1.25549194,
+            1.33642794,
+            1.002e-05
+          ]
+        },
+        "right_ee_joint_state": {
+          "position": [
+            0.0068,
+            0.0068
+          ]
+        }
+      },
+      "physics_steps": 48
+    },
+    {
+      "op": "act",
+      "control": {
+        "left_arm_joint_state": {
+          "position": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "left_ee_joint_state": {
+          "position": [
+            0.0068,
+            0.0068
+          ]
+        },
+        "right_arm_joint_state": {
+          "position": [
+            1.33643526,
+            1.65536216,
+            0.39986762,
+            1.25549194,
+            1.33642794,
+            1.002e-05
+          ]
+        },
+        "right_ee_joint_state": {
+          "position": [
+            0.0068,
+            0.0068
+          ]
+        }
+      },
+      "physics_steps": 110
+    },
+    {
+      "op": "act",
+      "control": {
+        "left_arm_joint_state": {
+          "position": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "left_ee_joint_state": {
+          "position": [
+            0.0068,
+            0.0068
+          ]
+        },
+        "right_arm_joint_state": {
+          "position": [
+            1.53406352,
+            1.63344473,
+            0.37465325,
+            1.25877896,
+            1.53405619,
+            1.988e-05
+          ]
+        },
+        "right_ee_joint_state": {
+          "position": [
+            0.044,
+            0.044
+          ]
+        }
+      },
+      "physics_steps": 38
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 82
+    },
+    {
+      "op": "act",
+      "control": {
+        "left_arm_joint_state": {
+          "position": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "left_ee_joint_state": {
+          "position": [
+            0.0068,
+            0.0068
+          ]
+        },
+        "right_arm_joint_state": {
+          "position": [
+            1.33643526,
+            1.65536216,
+            0.39986762,
+            1.25549194,
+            1.33642794,
+            1.002e-05
+          ]
+        },
+        "right_ee_joint_state": {
+          "position": [
+            0.021,
+            0.021
+          ]
+        }
+      },
+      "physics_steps": 38
+    },
+    {
+      "op": "act",
+      "control": {
+        "left_arm_joint_state": {
+          "position": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "left_ee_joint_state": {
+          "position": [
+            0.0068,
+            0.0068
+          ]
+        },
+        "right_arm_joint_state": {
+          "position": [
+            1.33643526,
+            1.65536216,
+            0.39986762,
+            1.25549194,
+            1.33642794,
+            1.002e-05
+          ]
+        },
+        "right_ee_joint_state": {
+          "position": [
+            0.0068,
+            0.0068
+          ]
+        }
+      },
+      "physics_steps": 35
+    },
+    {
+      "op": "wait",
+      "physics_steps": 134
+    },
+    {
+      "op": "act",
+      "control": {
+        "left_arm_joint_state": {
+          "position": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "left_ee_joint_state": {
+          "position": [
+            0.0068,
+            0.0068
+          ]
+        },
+        "right_arm_joint_state": {
+          "position": [
+            1.53406352,
+            1.63344473,
+            0.37465325,
+            1.25877896,
+            1.53405619,
+            1.988e-05
+          ]
+        },
+        "right_ee_joint_state": {
+          "position": [
+            0.044,
+            0.044
+          ]
+        }
+      },
+      "physics_steps": 38
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "wait",
+      "physics_steps": 29
+    },
+    {
+      "op": "submit",
+      "reason": "Reference tracking complete"
+    }
+  ],
+  "scope": "Adjust the right pendulum twice and withdraw between corrections. The left arm stays at home."
+}

@@ -1,0 +1,216 @@
+{
+  "task": "sweep",
+  "seed": 0,
+  "budget": 100,
+  "controller": "fixed_public_robot_commands",
+  "minimum_score": 0.001,
+  "require_success": false,
+  "requests": [
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.13,
+        -0.069,
+        0.915
+      ]
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.13,
+        -0.069,
+        0.806
+      ]
+    },
+    {
+      "op": "gripper",
+      "arm": "right_arm",
+      "opening": 0.0
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.13,
+        -0.069,
+        0.885
+      ]
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        -0.085,
+        -0.421,
+        0.885
+      ],
+      "yaw_degrees": 180
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        -0.085,
+        -0.421,
+        0.806
+      ],
+      "yaw_degrees": 180
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.32,
+        -0.294,
+        0.915
+      ]
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.32,
+        -0.294,
+        0.81
+      ]
+    },
+    {
+      "op": "gripper",
+      "arm": "left_arm",
+      "opening": 0.0
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.32,
+        -0.294,
+        0.865
+      ]
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.085,
+        -0.214,
+        0.865
+      ]
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.085,
+        -0.214,
+        0.809
+      ]
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.085,
+        -0.264,
+        0.809
+      ]
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.085,
+        -0.324,
+        0.809
+      ]
+    },
+    {
+      "op": "move",
+      "arm": "left_arm",
+      "tcp": [
+        -0.32,
+        -0.294,
+        0.885
+      ]
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        -0.085,
+        -0.421,
+        0.9650000000000001
+      ],
+      "yaw_degrees": 180
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.15,
+        -0.18,
+        0.985
+      ]
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.3513619303703308,
+        -0.06655009150505065,
+        0.9238227200508118
+      ],
+      "tilt_degrees": 0
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.3513619303703308,
+        -0.07399338659886742,
+        0.952714719270274
+      ],
+      "tilt_degrees": 15
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.3513619303703308,
+        -0.08866085721175976,
+        0.9786957809608782
+      ],
+      "tilt_degrees": 30
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.3513619303703308,
+        -0.10955293946060027,
+        0.9999953387041443
+      ],
+      "tilt_degrees": 45
+    },
+    {
+      "op": "move",
+      "arm": "right_arm",
+      "tcp": [
+        0.3513619303703308,
+        -0.13524587246592884,
+        1.015161862839052
+      ],
+      "tilt_degrees": 60
+    },
+    {
+      "op": "wait",
+      "physics_steps": 250
+    },
+    {
+      "op": "submit",
+      "reason": "Scripted task demonstration"
+    }
+  ]
+}

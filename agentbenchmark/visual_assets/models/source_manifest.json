@@ -1,0 +1,13 @@
+{
+  "products": {
+    "authoring": "Original AgentBenchmark geometry in scripts/modeling",
+    "units": "metres",
+    "runtime": "baked indexed meshes; Blender not required at runtime"
+  },
+  "status": "Asset visual review and all15 scripted native recording audits completed; household demos are partial workflows. Development physics thresholds remain uncalibrated.",
+  "football_player": {
+    "authoring": "Original AgentBenchmark voxel character in scripts/modeling/build_player.py",
+    "style": "block-pixel miniature; Manchester United 2007-08 Ronaldo 7 kit",
+    "runtime": "static figure plus rigid kicking-leg mesh parented to the physical launcher; no imported human base mesh"
+  }
+}

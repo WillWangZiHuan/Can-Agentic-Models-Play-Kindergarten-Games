@@ -1,0 +1,83 @@
+[
+  {
+    "file": "cotton_jersey_diff.jpg",
+    "asset": "cotton_jersey",
+    "map": "diff",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_diff_1k.jpg",
+    "sha256": "0f1b790e4087223275aaa6fdffdd46a556a26d2af72cd811acf72ba9c21ec1f6",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/cotton_jersey"
+  },
+  {
+    "file": "cotton_jersey_nor_gl.jpg",
+    "asset": "cotton_jersey",
+    "map": "nor_gl",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_nor_gl_1k.jpg",
+    "sha256": "9b79709806511b62567fb007ff61009c3b194bb0d0821fbaee3faf1b2bff0318",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/cotton_jersey"
+  },
+  {
+    "file": "cotton_jersey_rough.jpg",
+    "asset": "cotton_jersey",
+    "map": "rough",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_rough_1k.jpg",
+    "sha256": "89bed18f5c3f03fc7b4c2382446891629716278e521e06e8b7f6c8f02dd22590",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/cotton_jersey"
+  },
+  {
+    "file": "rough_linen_diff.jpg",
+    "asset": "rough_linen",
+    "map": "diff",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_diff_1k.jpg",
+    "sha256": "04897d7611d7390ddf5b2c6f7273f448dfc48341fdbd1f4f207fa30b331d7f57",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/rough_linen"
+  },
+  {
+    "file": "rough_linen_nor_gl.jpg",
+    "asset": "rough_linen",
+    "map": "nor_gl",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_nor_gl_1k.jpg",
+    "sha256": "e2402166d1a489f7414814e69e1836ab672aa24e30bec2d41fea356f81687e53",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/rough_linen"
+  },
+  {
+    "file": "rough_linen_rough.jpg",
+    "asset": "rough_linen",
+    "map": "rough",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_rough_1k.jpg",
+    "sha256": "734ad6718841a6e296aacaa6e9ee2e1686eed5f62bb8d71c915c5605e162bcb4",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/rough_linen"
+  },
+  {
+    "file": "white_oak_veneer_diff.jpg",
+    "asset": "white_oak_veneer",
+    "map": "diff",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_oak_veneer/white_oak_veneer_diff_1k.jpg",
+    "sha256": "8fdec14fd3c06de907693c9c3241037dc93327ad907296371a2f74a0becd8187",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/white_oak_veneer"
+  },
+  {
+    "file": "white_oak_veneer_nor_gl.jpg",
+    "asset": "white_oak_veneer",
+    "map": "nor_gl",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_oak_veneer/white_oak_veneer_nor_gl_1k.jpg",
+    "sha256": "9e8dd65e443d92107caa4cd30403d78946a8b8c5a6029e6446c7368865b1d1c0",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/white_oak_veneer"
+  },
+  {
+    "file": "white_oak_veneer_rough.jpg",
+    "asset": "white_oak_veneer",
+    "map": "rough",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_oak_veneer/white_oak_veneer_rough_1k.jpg",
+    "sha256": "a8670e80f203bd031ac3c80f0f606383be51a0ee108e016fa19cad6b9bd373e7",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/white_oak_veneer"
+  }
+]
